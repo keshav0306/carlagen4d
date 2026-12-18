@@ -1,0 +1,198 @@
+[
+  {
+    "glb": "../assets/proc_tree_00.glb",
+    "id": "proc_tree_00",
+    "category": "tree",
+    "label": "Proc Tree 00",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 12.143
+  },
+  {
+    "glb": "../assets/proc_tree_01.glb",
+    "id": "proc_tree_01",
+    "category": "tree",
+    "label": "Proc Tree 01",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 7.945
+  },
+  {
+    "glb": "../assets/proc_tree_02.glb",
+    "id": "proc_tree_02",
+    "category": "tree",
+    "label": "Proc Tree 02",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 12.013
+  },
+  {
+    "glb": "../assets/proc_tree_03.glb",
+    "id": "proc_tree_03",
+    "category": "tree",
+    "label": "Proc Tree 03",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 12.235
+  },
+  {
+    "glb": "../assets/proc_tree_04.glb",
+    "id": "proc_tree_04",
+    "category": "tree",
+    "label": "Proc Tree 04",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 8.669
+  },
+  {
+    "glb": "../assets/proc_tree_05.glb",
+    "id": "proc_tree_05",
+    "category": "tree",
+    "label": "Proc Tree 05",
+    "type": "tree",
+    "description": "Procedurally generated tree",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 9.951
+  },
+  {
+    "glb": "../assets/proc_bush_00.glb",
+    "id": "proc_bush_00",
+    "category": "bush",
+    "label": "Proc Bush 00",
+    "type": "prop",
+    "description": "Procedurally generated bush",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 1.235
+  },
+  {
+    "glb": "../assets/proc_bush_01.glb",
+    "id": "proc_bush_01",
+    "category": "bush",
+    "label": "Proc Bush 01",
+    "type": "prop",
+    "description": "Procedurally generated bush",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 1.639
+  },
+  {
+    "glb": "../assets/proc_bush_02.glb",
+    "id": "proc_bush_02",
+    "category": "bush",
+    "label": "Proc Bush 02",
+    "type": "prop",
+    "description": "Procedurally generated bush",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 1.726
+  },
+  {
+    "glb": "../assets/proc_bush_03.glb",
+    "id": "proc_bush_03",
+    "category": "bush",
+    "label": "Proc Bush 03",
+    "type": "prop",
+    "description": "Procedurally generated bush",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 1.168
+  },
+  {
+    "glb": "../assets/proc_grass_00.glb",
+    "id": "proc_grass_00",
+    "category": "grass",
+    "label": "Proc Grass 00",
+    "type": "prop",
+    "description": "Procedurally generated grass",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 0.695
+  },
+  {
+    "glb": "../assets/proc_grass_01.glb",
+    "id": "proc_grass_01",
+    "category": "grass",
+    "label": "Proc Grass 01",
+    "type": "prop",
+    "description": "Procedurally generated grass",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 0.7
+  },
+  {
+    "glb": "../assets/proc_grass_02.glb",
+    "id": "proc_grass_02",
+    "category": "grass",
+    "label": "Proc Grass 02",
+    "type": "prop",
+    "description": "Procedurally generated grass",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 0.666
+  },
+  {
+    "glb": "../assets/proc_grass_03.glb",
+    "id": "proc_grass_03",
+    "category": "grass",
+    "label": "Proc Grass 03",
+    "type": "prop",
+    "description": "Procedurally generated grass",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 0.68
+  }
+]

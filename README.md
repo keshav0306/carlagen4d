@@ -16,6 +16,8 @@ blender_*.py, composite.py   Blender background rendering and compositing (calle
 verification/          per-stage workers (background, foreground agents) with self-checks
 common/paths.py        every path used by the scripts (CARLA_ROOT, CARLAGEN4D_DATA/OUT/CKPT)
 scripts/               CARLA start/stop helpers, trajectory validation
+tools/                 procedural building / vegetation generators, GLB ingestion and cleanup
+assets/                background GLB models (not included; see assets/README.md)
 
 prompts/               map_eval_250.jsonl (250 prompts, 4 sets), subset30.json
 splits/                data_mixing.json (train / val / test maps), test_routes/ (32 test-town routes)
@@ -53,8 +55,8 @@ Every directory has its own README with the commands to run it.
    Set `LLM_TRACE_PATH` to log token usage per call.
 4. **Paths**: `export CARLAGEN4D_DATA=... CARLAGEN4D_OUT=... CARLAGEN4D_CKPT=...` (defaults: `data/`,
    `outputs/`, `checkpoints/` in the repository).
-5. **Background assets**: place the GLB assets in `assets/` (referenced by `carlagen4d/assets.json`); Blender
-   4.1 is needed for background rendering (`BLENDER_BIN`).
+5. **Background assets**: generate the procedural models with `tools/` and download the third-party models
+   into `assets/`; see `assets/README.md`. Blender 4.1 is needed for both (`BLENDER_BIN`).
 
 ## Quick start
 

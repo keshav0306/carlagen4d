@@ -1,0 +1,226 @@
+[
+  {
+    "glb": "../assets/proc_residential_00.glb",
+    "id": "proc_residential_00",
+    "category": "residential",
+    "label": "Proc Residential 00",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 8.535
+  },
+  {
+    "glb": "../assets/proc_residential_01.glb",
+    "id": "proc_residential_01",
+    "category": "residential",
+    "label": "Proc Residential 01",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 11.654
+  },
+  {
+    "glb": "../assets/proc_residential_02.glb",
+    "id": "proc_residential_02",
+    "category": "residential",
+    "label": "Proc Residential 02",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 11.475
+  },
+  {
+    "glb": "../assets/proc_residential_03.glb",
+    "id": "proc_residential_03",
+    "category": "residential",
+    "label": "Proc Residential 03",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 8.485
+  },
+  {
+    "glb": "../assets/proc_residential_04.glb",
+    "id": "proc_residential_04",
+    "category": "residential",
+    "label": "Proc Residential 04",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 11.304
+  },
+  {
+    "glb": "../assets/proc_residential_05.glb",
+    "id": "proc_residential_05",
+    "category": "residential",
+    "label": "Proc Residential 05",
+    "type": "house",
+    "description": "Procedurally generated residential building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 9.982
+  },
+  {
+    "glb": "../assets/proc_commercial_00.glb",
+    "id": "proc_commercial_00",
+    "category": "commercial",
+    "label": "Proc Commercial 00",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 31.148
+  },
+  {
+    "glb": "../assets/proc_commercial_01.glb",
+    "id": "proc_commercial_01",
+    "category": "commercial",
+    "label": "Proc Commercial 01",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 23.448
+  },
+  {
+    "glb": "../assets/proc_commercial_02.glb",
+    "id": "proc_commercial_02",
+    "category": "commercial",
+    "label": "Proc Commercial 02",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 19.646
+  },
+  {
+    "glb": "../assets/proc_commercial_03.glb",
+    "id": "proc_commercial_03",
+    "category": "commercial",
+    "label": "Proc Commercial 03",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 15.539
+  },
+  {
+    "glb": "../assets/proc_commercial_04.glb",
+    "id": "proc_commercial_04",
+    "category": "commercial",
+    "label": "Proc Commercial 04",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 30.513
+  },
+  {
+    "glb": "../assets/proc_commercial_05.glb",
+    "id": "proc_commercial_05",
+    "category": "commercial",
+    "label": "Proc Commercial 05",
+    "type": "building",
+    "description": "Procedurally generated commercial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 30.454
+  },
+  {
+    "glb": "../assets/proc_industrial_00.glb",
+    "id": "proc_industrial_00",
+    "category": "industrial",
+    "label": "Proc Industrial 00",
+    "type": "building",
+    "description": "Procedurally generated industrial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 8.715
+  },
+  {
+    "glb": "../assets/proc_industrial_01.glb",
+    "id": "proc_industrial_01",
+    "category": "industrial",
+    "label": "Proc Industrial 01",
+    "type": "building",
+    "description": "Procedurally generated industrial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 9.55
+  },
+  {
+    "glb": "../assets/proc_industrial_02.glb",
+    "id": "proc_industrial_02",
+    "category": "industrial",
+    "label": "Proc Industrial 02",
+    "type": "building",
+    "description": "Procedurally generated industrial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 10.631
+  },
+  {
+    "glb": "../assets/proc_industrial_03.glb",
+    "id": "proc_industrial_03",
+    "category": "industrial",
+    "label": "Proc Industrial 03",
+    "type": "building",
+    "description": "Procedurally generated industrial building",
+    "angle_offset": [
+      0,
+      0,
+      0
+    ],
+    "target_height": 10.952
+  }
+]

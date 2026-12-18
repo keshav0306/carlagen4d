@@ -3,7 +3,8 @@ __pycache__/
 outputs/
 data/
 checkpoints/
-assets/
+assets/*
+!assets/README.md
 baselines/ttsg/upstream/
 /third_party/
 *.log
