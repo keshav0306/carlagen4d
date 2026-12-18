@@ -1,0 +1,8 @@
+{
+ "id": "E70",
+ "map_id": "T29",
+ "group": "elevation",
+ "category": "Pedestrian Intrusion on Straight Roads",
+ "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian appears from a driveway on the left and suddenly stops and walks diagonally.",
+ "z_range_m": 12.0
+}

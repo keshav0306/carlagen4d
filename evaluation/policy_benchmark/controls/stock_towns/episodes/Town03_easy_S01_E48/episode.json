@@ -1,0 +1,10 @@
+{
+ "id": "Town03_easy_S01_E48",
+ "category": "Lane Change Interference",
+ "prompt": "The ego vehicle is changing to the right lane; the adversarial car is driving parallel to the ego and blocking its path.",
+ "map_id": "Town03",
+ "town": "Town03",
+ "source_episode": "easy_S01_E48",
+ "source_group": "easy",
+ "kind": "stock-town replica"
+}

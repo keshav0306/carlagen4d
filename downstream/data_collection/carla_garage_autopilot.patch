@@ -1,0 +1,17 @@
+diff --git a/team_code/autopilot.py b/team_code/autopilot.py
+index 2d463c3..1219947 100644
+--- a/team_code/autopilot.py
++++ b/team_code/autopilot.py
+@@ -425,7 +425,11 @@ class AutoPilot(autonomous_agent_local.AutonomousAgent):
+       next_target_point, next_far_command = command_route[0]
+ 
+     # Update command history and save driving datas
+-    if (target_point != self.target_point_prev).all():
++    # .all() was .any(): target_point is the 3-D world position of the next sparse route node, and on a flat
++    # generated map every node has z == 0.0, so requiring *every* component to differ made this permanently
++    # False after the first tick. The command deque then never advanced past its initial LANEFOLLOW and no
++    # turn command ever reached the training labels. .any() is the intended "the target point changed" test.
++    if (target_point != self.target_point_prev).any():
+       self.target_point_prev = target_point
+       self.commands.append(far_command.value)
+       self.next_commands.append(next_far_command.value)

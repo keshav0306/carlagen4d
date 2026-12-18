@@ -1,0 +1,10 @@
+# B1 (2026-09-16): same prompts / temperature as non_api_cot_attr_20m.yaml, Interpreter backend = anthropic_agent.BaseAgent
+EXPERIMENT_NAME: 'attr_ind_motion_cot_attr_20m_anthropic'
+
+LLM:
+  CODEX:
+    MODEL: 'anthropic'
+    PROMPT_FILE: 'attr_ind_motion/non_api_cot_attr_20m.prompt'
+    SYS_PROMPT_FILE: 'attr_ind_motion/sys_non_api_cot_attr_20m.prompt'
+    TEMPERATURE: 0.1
+    MAX_TOKENS: 2048

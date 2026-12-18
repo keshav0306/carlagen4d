@@ -1,0 +1,1763 @@
+<OpenDRIVE>
+  <header revMajor="1" revMinor="6" name="grid2x2_arc" version="1.00" date="2026-09-13T08:33:41" north="248.0488" south="-0.0000" east="200.0000" west="0.0000" vendor="layout_dsl">
+    <geoReference>+proj=tmerc +lat_0=0 +lon_0=0 +k=1 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs</geoReference>
+  </header>
+  <road name="r1" length="68.013700" id="1" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1000" />
+      <successor elementType="junction" elementId="1001" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="16.000000" y="0.000000" hdg="0.00000000" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r2" length="68.013700" id="2" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1002" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="116.000000" y="0.000000" hdg="0.00000000" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r3" length="68.013700" id="3" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1004" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="16.000000" y="100.000000" hdg="0.00000000" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals><signal name="auto_Sign_Stop" id="2009" s="3.0000" t="6.1000" zOffset="0.0" hOffset="3.141593" roll="0.0" pitch="0.0" orientation="-" dynamic="no" country="OpenDRIVE" type="206" subtype="-1" value="-1" text="" height="1.0" width="0.97"><validity fromLane="1" toLane="1" /></signal></signals>
+  </road>
+  <road name="r4" length="68.013700" id="4" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1004" />
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="116.000000" y="100.000000" hdg="0.00000000" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals><signal name="auto_Sign_Stop" id="2011" s="65.0137" t="-6.1000" zOffset="0.0" hOffset="3.141593" roll="0.0" pitch="0.0" orientation="+" dynamic="no" country="OpenDRIVE" type="206" subtype="-1" value="-1" text="" height="1.0" width="0.97"><validity fromLane="-1" toLane="-1" /></signal></signals>
+  </road>
+  <road name="r5" length="68.013700" id="5" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1000" />
+      <successor elementType="junction" elementId="1003" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="16.000000" hdg="1.57079633" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r6" length="68.013700" id="6" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1003" />
+      <successor elementType="junction" elementId="1006" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="116.000000" hdg="1.57079633" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r7" length="68.013700" id="7" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1001" />
+      <successor elementType="junction" elementId="1004" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="100.000000" y="16.000000" hdg="1.57079633" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals><signal name="auto_Sign_Stop" id="2008" s="3.0000" t="6.1000" zOffset="0.0" hOffset="3.141593" roll="0.0" pitch="0.0" orientation="-" dynamic="no" country="OpenDRIVE" type="206" subtype="-1" value="-1" text="" height="1.0" width="0.97"><validity fromLane="1" toLane="1" /></signal><signal name="auto_Sign_Stop" id="2010" s="65.0137" t="-6.1000" zOffset="0.0" hOffset="3.141593" roll="0.0" pitch="0.0" orientation="+" dynamic="no" country="OpenDRIVE" type="206" subtype="-1" value="-1" text="" height="1.0" width="0.97"><validity fromLane="-1" toLane="-1" /></signal></signals>
+  </road>
+  <road name="r8" length="68.013700" id="8" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1002" />
+      <successor elementType="junction" elementId="1005" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="16.000000" hdg="1.57079633" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r9" length="68.013700" id="9" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1005" />
+      <successor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="116.000000" hdg="1.57079633" length="68.013700">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="r10" length="197.011406" id="10" junction="-1" rule="RHT">
+    <link>
+      <predecessor elementType="junction" elementId="1006" />
+      <successor elementType="junction" elementId="1007" />
+    </link>
+    <type s="0" type="town">
+      <speed max="50" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="11.313708" y="211.313708" hdg="0.78539816" length="197.011406">
+        <arc curvature="-0.0079731238" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+          <lane id="1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false">
+            <roadMark sOffset="0.0000" type="broken" weight="standard" color="yellow" width="0.12" laneChange="both" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="solid" weight="standard" color="white" width="0.15" laneChange="none" /><speed sOffset="0" max="50.0" unit="km/h" />
+          </lane>
+          <lane id="-2" type="sidewalk" level="false">
+            <width sOffset="0" a="2.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BL_r1-r5_R" length="25.132741" id="11" junction="1000" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="start" />
+      <successor elementType="road" elementId="5" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="16.000000" y="0.000000" hdg="3.14159265" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="4.686292" y="4.686292" hdg="2.35619449" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BL_r5-r1_L" length="25.132741" id="12" junction="1000" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="start" />
+      <successor elementType="road" elementId="1" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="16.000000" hdg="4.71238898" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="4.686292" y="4.686292" hdg="5.49778714" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BM_r1-r2" length="31.986300" id="13" junction="1001" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="2" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="84.013700" y="0.000000" hdg="0.00000000" length="31.986300">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BM_r1-r7_L" length="25.121984" id="14" junction="1001" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="1" contactPoint="end" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="84.013700" y="0.000000" hdg="0.00000000" length="12.559697">
+        <arc curvature="0.0625914237" />
+      </geometry>
+      <geometry s="12.559697" x="95.319140" y="4.687710" hdg="0.78612933" length="12.562287">
+        <arc curvature="0.0624621149" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BM_r2-r7_R" length="25.132741" id="15" junction="1001" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="2" contactPoint="start" />
+      <successor elementType="road" elementId="7" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="116.000000" y="0.000000" hdg="3.14159265" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="104.686292" y="4.686292" hdg="2.35619449" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BM_r7-r1_R" length="25.121984" id="16" junction="1001" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="start" />
+      <successor elementType="road" elementId="1" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="100.000000" y="16.000000" hdg="4.71238898" length="12.562287">
+        <arc curvature="-0.0624621149" />
+      </geometry>
+      <geometry s="12.562287" x="95.319140" y="4.687710" hdg="3.92772199" length="12.559697">
+        <arc curvature="-0.0625914237" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BM_r7-r2_L" length="25.132741" id="17" junction="1001" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="start" />
+      <successor elementType="road" elementId="2" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="100.000000" y="16.000000" hdg="4.71238898" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="104.686292" y="4.686292" hdg="5.49778714" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BR_r2-r8_L" length="25.121984" id="18" junction="1002" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="2" contactPoint="end" />
+      <successor elementType="road" elementId="8" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="184.013700" y="0.000000" hdg="0.00000000" length="12.559697">
+        <arc curvature="0.0625914237" />
+      </geometry>
+      <geometry s="12.559697" x="195.319140" y="4.687710" hdg="0.78612933" length="12.562287">
+        <arc curvature="0.0624621149" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_BR_r8-r2_R" length="25.121984" id="19" junction="1002" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="start" />
+      <successor elementType="road" elementId="2" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="16.000000" hdg="4.71238898" length="12.562287">
+        <arc curvature="-0.0624621149" />
+      </geometry>
+      <geometry s="12.562287" x="195.319140" y="4.687710" hdg="3.92772199" length="12.559697">
+        <arc curvature="-0.0625914237" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_ML_r5-r6" length="31.986300" id="20" junction="1003" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="end" />
+      <successor elementType="road" elementId="6" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="84.013700" hdg="1.57079633" length="31.986300">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_ML_r5-r3_R" length="25.121984" id="21" junction="1003" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="5" contactPoint="end" />
+      <successor elementType="road" elementId="3" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="84.013700" hdg="1.57079633" length="12.559697">
+        <arc curvature="-0.0625914237" />
+      </geometry>
+      <geometry s="12.559697" x="4.687710" y="95.319140" hdg="0.78466700" length="12.562287">
+        <arc curvature="-0.0624621149" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_ML_r6-r3_L" length="25.132741" id="22" junction="1003" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="6" contactPoint="start" />
+      <successor elementType="road" elementId="3" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="116.000000" hdg="4.71238898" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="4.686292" y="104.686292" hdg="5.49778714" length="12.566371">
+        <arc curvature="0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_ML_r3-r5_L" length="25.121984" id="23" junction="1003" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="start" />
+      <successor elementType="road" elementId="5" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="16.000000" y="100.000000" hdg="3.14159265" length="12.562287">
+        <arc curvature="0.0624621149" />
+      </geometry>
+      <geometry s="12.562287" x="4.687710" y="95.319140" hdg="3.92625965" length="12.559697">
+        <arc curvature="0.0625914237" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_ML_r3-r6_R" length="25.132741" id="24" junction="1003" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="start" />
+      <successor elementType="road" elementId="6" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="16.000000" y="100.000000" hdg="3.14159265" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+      <geometry s="12.566371" x="4.686292" y="104.686292" hdg="2.35619449" length="12.566371">
+        <arc curvature="-0.0625000000" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MM_r3-r4" length="31.986300" id="25" junction="1004" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="end" />
+      <successor elementType="road" elementId="4" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="84.013700" y="100.000000" hdg="0.00000000" length="31.986300">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MM_r7-r3_L" length="25.111221" id="26" junction="1004" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="3" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="100.000000" y="84.013700" hdg="1.57079633" length="12.555611">
+        <arc curvature="0.0625535615" />
+      </geometry>
+      <geometry s="12.555611" x="95.317721" y="95.317721" hdg="2.35619449" length="12.555611">
+        <arc curvature="0.0625535615" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MM_r7-r4_R" length="25.121984" id="27" junction="1004" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="7" contactPoint="end" />
+      <successor elementType="road" elementId="4" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="100.000000" y="84.013700" hdg="1.57079633" length="12.559697">
+        <arc curvature="-0.0625914237" />
+      </geometry>
+      <geometry s="12.559697" x="104.687710" y="95.319140" hdg="0.78466700" length="12.562287">
+        <arc curvature="-0.0624621149" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MM_r3-r7_R" length="25.111221" id="28" junction="1004" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="3" contactPoint="end" />
+      <successor elementType="road" elementId="7" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="84.013700" y="100.000000" hdg="0.00000000" length="12.555611">
+        <arc curvature="-0.0625535615" />
+      </geometry>
+      <geometry s="12.555611" x="95.317721" y="95.317721" hdg="-0.78539816" length="12.555611">
+        <arc curvature="-0.0625535615" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MM_r4-r7_L" length="25.121984" id="29" junction="1004" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="start" />
+      <successor elementType="road" elementId="7" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="116.000000" y="100.000000" hdg="3.14159265" length="12.562287">
+        <arc curvature="0.0624621149" />
+      </geometry>
+      <geometry s="12.562287" x="104.687710" y="95.319140" hdg="3.92625965" length="12.559697">
+        <arc curvature="0.0625914237" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MR_r8-r9" length="31.986300" id="30" junction="1005" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="84.013700" hdg="1.57079633" length="31.986300">
+        <line />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <left>
+          <lane id="1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </left>
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MR_r8-r4_L" length="25.111221" id="31" junction="1005" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="8" contactPoint="end" />
+      <successor elementType="road" elementId="4" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="84.013700" hdg="1.57079633" length="12.555611">
+        <arc curvature="0.0625535615" />
+      </geometry>
+      <geometry s="12.555611" x="195.317721" y="95.317721" hdg="2.35619449" length="12.555611">
+        <arc curvature="0.0625535615" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MR_r9-r4_R" length="25.121984" id="32" junction="1005" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="start" />
+      <successor elementType="road" elementId="4" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="116.000000" hdg="4.71238898" length="12.562287">
+        <arc curvature="-0.0624621149" />
+      </geometry>
+      <geometry s="12.562287" x="195.319140" y="104.687710" hdg="3.92772199" length="12.559697">
+        <arc curvature="-0.0625914237" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MR_r4-r8_R" length="25.111221" id="33" junction="1005" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="end" />
+      <successor elementType="road" elementId="8" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="184.013700" y="100.000000" hdg="0.00000000" length="12.555611">
+        <arc curvature="-0.0625535615" />
+      </geometry>
+      <geometry s="12.555611" x="195.317721" y="95.317721" hdg="-0.78539816" length="12.555611">
+        <arc curvature="-0.0625535615" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_MR_r4-r9_L" length="25.121984" id="34" junction="1005" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="4" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="184.013700" y="100.000000" hdg="0.00000000" length="12.559697">
+        <arc curvature="0.0625914237" />
+      </geometry>
+      <geometry s="12.559697" x="195.319140" y="104.687710" hdg="0.78612933" length="12.562287">
+        <arc curvature="0.0624621149" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_TL_r6-r10_R" length="30.324915" id="35" junction="1006" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="6" contactPoint="end" />
+      <successor elementType="road" elementId="10" contactPoint="start" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="0.000000" y="184.013700" hdg="1.57079633" length="15.162112">
+        <arc curvature="-0.0259225357" />
+      </geometry>
+      <geometry s="15.162112" x="2.941500" y="198.788441" hdg="1.17775593" length="15.162802">
+        <arc curvature="-0.0258763360" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="-1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_TL_r10-r6_L" length="30.324915" id="36" junction="1006" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="10" contactPoint="start" />
+      <successor elementType="road" elementId="6" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="11.313708" y="211.313708" hdg="3.92699082" length="15.162802">
+        <arc curvature="0.0258763360" />
+      </geometry>
+      <geometry s="15.162802" x="2.941500" y="198.788441" hdg="4.31934858" length="15.162112">
+        <arc curvature="0.0259225357" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_TR_r9-r10_L" length="30.324915" id="37" junction="1007" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="9" contactPoint="end" />
+      <successor elementType="road" elementId="10" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="200.000000" y="184.013700" hdg="1.57079633" length="15.162112">
+        <arc curvature="0.0259225357" />
+      </geometry>
+      <geometry s="15.162112" x="197.058500" y="198.788441" hdg="1.96383673" length="15.162802">
+        <arc curvature="0.0258763360" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <road name="J_TR_r10-r9_R" length="30.324915" id="38" junction="1007" rule="RHT">
+    <link>
+      <predecessor elementType="road" elementId="10" contactPoint="end" />
+      <successor elementType="road" elementId="9" contactPoint="end" />
+    </link>
+    <type s="0" type="town">
+      <speed max="30" unit="km/h" />
+    </type>
+    <planView>
+      <geometry s="0.000000" x="188.686292" y="211.313708" hdg="-0.78539816" length="15.162802">
+        <arc curvature="-0.0258763360" />
+      </geometry>
+      <geometry s="15.162802" x="197.058500" y="198.788441" hdg="-1.17775593" length="15.162112">
+        <arc curvature="-0.0259225357" />
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="0.000000000000" />
+    </elevationProfile>
+    <lateralProfile />
+    <lanes>
+      <laneOffset s="0.000000" a="0.000000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+      <laneSection s="0.000000">
+        <center>
+          <lane id="0" type="none" level="false"><roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /></lane>
+        </center>
+        <right>
+          <lane id="-1" type="driving" level="false">
+            <link>
+              <predecessor id="-1" />
+              <successor id="1" />
+            </link>
+            <width sOffset="0" a="3.500000" b="0.00000000" c="0.0000000000" d="-0.000000000000" />
+            <roadMark sOffset="0.0000" type="none" weight="standard" color="standard" width="0.00" laneChange="none" /><speed sOffset="0" max="30.0" unit="km/h" />
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects />
+    <signals />
+  </road>
+  <junction id="1000" name="J_BL" type="default">
+    <connection id="0" incomingRoad="1" connectingRoad="11" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="5" connectingRoad="12" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1001" name="J_BM" type="default">
+    <connection id="0" incomingRoad="1" connectingRoad="13" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="2" connectingRoad="13" contactPoint="end">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="1" connectingRoad="14" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="3" incomingRoad="2" connectingRoad="15" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="4" incomingRoad="7" connectingRoad="16" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="5" incomingRoad="7" connectingRoad="17" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1002" name="J_BR" type="default">
+    <connection id="0" incomingRoad="2" connectingRoad="18" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="8" connectingRoad="19" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1003" name="J_ML" type="default">
+    <connection id="0" incomingRoad="5" connectingRoad="20" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="6" connectingRoad="20" contactPoint="end">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="5" connectingRoad="21" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="3" incomingRoad="6" connectingRoad="22" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="4" incomingRoad="3" connectingRoad="23" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="5" incomingRoad="3" connectingRoad="24" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1004" name="J_MM" type="default">
+    <connection id="0" incomingRoad="3" connectingRoad="25" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="4" connectingRoad="25" contactPoint="end">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="7" connectingRoad="26" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="3" incomingRoad="7" connectingRoad="27" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="4" incomingRoad="3" connectingRoad="28" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="5" incomingRoad="4" connectingRoad="29" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1005" name="J_MR" type="default">
+    <connection id="0" incomingRoad="8" connectingRoad="30" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="9" connectingRoad="30" contactPoint="end">
+      <laneLink from="1" to="1" />
+    </connection>
+    <connection id="2" incomingRoad="8" connectingRoad="31" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="3" incomingRoad="9" connectingRoad="32" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+    <connection id="4" incomingRoad="4" connectingRoad="33" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="5" incomingRoad="4" connectingRoad="34" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1006" name="J_TL" type="default">
+    <connection id="0" incomingRoad="6" connectingRoad="35" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="10" connectingRoad="36" contactPoint="start">
+      <laneLink from="1" to="-1" />
+    </connection>
+  </junction>
+  <junction id="1007" name="J_TR" type="default">
+    <connection id="0" incomingRoad="9" connectingRoad="37" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+    <connection id="1" incomingRoad="10" connectingRoad="38" contactPoint="start">
+      <laneLink from="-1" to="-1" />
+    </connection>
+  </junction>
+</OpenDRIVE>

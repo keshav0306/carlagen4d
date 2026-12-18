@@ -1,0 +1,8 @@
+{
+ "id": "E41",
+ "map_id": "A01",
+ "group": "easy",
+ "category": "Opposite-Lane Bypass with Oncoming Hazards",
+ "prompt": "The ego approaches a parked car that is blocking its lane and must use the opposite lane to bypass the vehicle, cautiously monitoring oncoming traffic, and suddenly encounters a jaywalking pedestrian, requiring the ego to quickly assess the situation and respond appropriately to avoid a collision.",
+ "z_range_m": 0.0
+}

@@ -1,0 +1,8 @@
+{
+ "id": "E95",
+ "map_id": "T32",
+ "group": "junction",
+ "category": "Intersection Turns with Adversarial Agents",
+ "prompt": "The ego vehicle is turning left at an intersection; the adversarial cyclist on the left front suddenly stops in the middle of the intersection and dismounts, obstructing the ego vehicle's path.",
+ "z_range_m": 0.0
+}

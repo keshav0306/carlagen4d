@@ -1,0 +1,10 @@
+{
+ "id": "Town02_easy_A01_E41",
+ "category": "Opposite-Lane Bypass with Oncoming Hazards",
+ "prompt": "The ego approaches a parked car that is blocking its lane and must use the opposite lane to bypass the vehicle, cautiously monitoring oncoming traffic, and suddenly encounters a jaywalking pedestrian, requiring the ego to quickly assess the situation and respond appropriately to avoid a collision.",
+ "map_id": "Town02",
+ "town": "Town02",
+ "source_episode": "easy_A01_E41",
+ "source_group": "easy",
+ "kind": "stock-town replica"
+}

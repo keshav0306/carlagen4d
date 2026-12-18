@@ -1,0 +1,21 @@
+{
+  "name": "TTSG",
+  "paper": "Traffic Scene Generation from Natural Language Description for Autonomous Vehicles with Large Language Model",
+  "venue": "arXiv 2024 (v1 baseline)",
+  "official_repository": "https://github.com/basiclab/TTSG",
+  "revision": "155e9c148ac668a8e85d91550d9884246288ad38",
+  "revision_date": "2024-09-18",
+  "license": "Repository README displays Apache-2.0, but the pinned revision has no root LICENSE file",
+  "python": "3.10",
+  "carla": "0.9.15",
+  "upstream_path": "upstream",
+  "scientific_scope": "Free-text scene planning/rendering plus SafeBench SAC training/evaluation.",
+  "local_patches": [
+    "Replace eval() of LLM-generated literals with ast.literal_eval() in text_to_scene.py and prompt validators",
+    "Allow dependency-injected chat clients for offline testing and lazy-load optional API/render dependencies",
+    "Fix planning prompt return_ego formatting from a Python set literal to the intended boolean string",
+    "Avoid reloading a CARLA town when TTSG graph enrichment already loaded the selected town",
+    "Add a finite simulation horizon and guaranteed cleanup to the standalone scene renderer"
+  ],
+  "redistribution_note": "Research checkout only; confirm repository licensing before public redistribution."
+}

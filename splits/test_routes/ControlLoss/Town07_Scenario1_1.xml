@@ -1,0 +1,12 @@
+<routes><route id="0" town="Town07">
+      <waypoints>
+         <position x="-90.286865" y="117.716331" z="0.0" />
+         <position x="-191.772461" y="106.440178" z="0.0" />
+      </waypoints>
+      <scenarios>
+         <scenario name="ControlLoss_1" type="ControlLoss">
+            <trigger_point x="-141.32803344726562" y="111.85556030273438" yaw="186.12742614746094" z="0.0" />
+         </scenario>
+      </scenarios>
+   </route>
+   </routes>

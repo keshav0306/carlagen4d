@@ -1,0 +1,107 @@
+[
+ {
+  "name": "easy_G01_E27",
+  "dir": "episodes/easy_G01_E27",
+  "group": "easy",
+  "map": "G01",
+  "episode": "E27"
+ },
+ {
+  "name": "easy_G03_E03",
+  "dir": "episodes/easy_G03_E03",
+  "group": "easy",
+  "map": "G03",
+  "episode": "E03"
+ },
+ {
+  "name": "easy_A01_E41",
+  "dir": "episodes/easy_A01_E41",
+  "group": "easy",
+  "map": "A01",
+  "episode": "E41"
+ },
+ {
+  "name": "easy_A03_E43",
+  "dir": "episodes/easy_A03_E43",
+  "group": "easy",
+  "map": "A03",
+  "episode": "E43"
+ },
+ {
+  "name": "easy_S01_E48",
+  "dir": "episodes/easy_S01_E48",
+  "group": "easy",
+  "map": "S01",
+  "episode": "E48"
+ },
+ {
+  "name": "junction_T01_E71",
+  "dir": "episodes/junction_T01_E71",
+  "group": "junction",
+  "map": "T01",
+  "episode": "E71"
+ },
+ {
+  "name": "junction_T04_E72",
+  "dir": "episodes/junction_T04_E72",
+  "group": "junction",
+  "map": "T04",
+  "episode": "E72"
+ },
+ {
+  "name": "junction_T20_E79",
+  "dir": "episodes/junction_T20_E79",
+  "group": "junction",
+  "map": "T20",
+  "episode": "E79"
+ },
+ {
+  "name": "junction_T25_E82",
+  "dir": "episodes/junction_T25_E82",
+  "group": "junction",
+  "map": "T25",
+  "episode": "E82"
+ },
+ {
+  "name": "junction_T32_E95",
+  "dir": "episodes/junction_T32_E95",
+  "group": "junction",
+  "map": "T32",
+  "episode": "E95"
+ },
+ {
+  "name": "elevation_H01_E59",
+  "dir": "episodes/elevation_H01_E59",
+  "group": "elevation",
+  "map": "H01",
+  "episode": "E59"
+ },
+ {
+  "name": "elevation_H02_E105",
+  "dir": "episodes/elevation_H02_E105",
+  "group": "elevation",
+  "map": "H02",
+  "episode": "E105"
+ },
+ {
+  "name": "elevation_H04_E67",
+  "dir": "episodes/elevation_H04_E67",
+  "group": "elevation",
+  "map": "H04",
+  "episode": "E67"
+ },
+ {
+  "name": "elevation_T03_E69",
+  "dir": "episodes/elevation_T03_E69",
+  "group": "elevation",
+  "map": "T03",
+  "episode": "E69"
+ },
+ {
+  "name": "elevation_T29_E70",
+  "dir": "episodes/elevation_T29_E70",
+  "group": "elevation",
+  "map": "T29",
+  "episode": "E70"
+ }
+]

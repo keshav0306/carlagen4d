@@ -1,0 +1,10 @@
+{
+ "id": "Town03_easy_G01_E27",
+ "category": "Intersection Right-of-Way Violations",
+ "prompt": "The ego vehicle is maintaining a constant speed; the adversarial car, coming from the right, blocks multiple lanes by driving extremely slowly, forcing the ego vehicle to change lanes.",
+ "map_id": "Town03",
+ "town": "Town03",
+ "source_episode": "easy_G01_E27",
+ "source_group": "easy",
+ "kind": "stock-town replica"
+}

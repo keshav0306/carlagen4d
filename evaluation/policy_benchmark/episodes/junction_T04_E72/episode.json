@@ -1,0 +1,8 @@
+{
+ "id": "E72",
+ "map_id": "T04",
+ "group": "junction",
+ "category": "Intersection Turns with Adversarial Agents",
+ "prompt": "The ego vehicle is turning right at an intersection; the adversarial motorcyclist on the opposite sidewalk abruptly crosses the road from the right front and comes to a halt in the center of the intersection.",
+ "z_range_m": 0.0
+}

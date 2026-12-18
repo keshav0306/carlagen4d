@@ -1,0 +1,91 @@
+diff --git a/team_code/birds_eye_view/birdview_map_opencv.py b/team_code/birds_eye_view/birdview_map_opencv.py
+index ba6640a..a988054 100644
+--- a/team_code/birds_eye_view/birdview_map_opencv.py
++++ b/team_code/birds_eye_view/birdview_map_opencv.py
+@@ -88,22 +88,27 @@ class MapImage(object):
+     lane_marking_white_solid_surface = np.zeros((width_in_pixels, width_in_pixels))
+     lane_marking_all_surface = np.zeros((width_in_pixels, width_in_pixels))
+ 
+-    topology = [x[0] for x in carla_map_local.get_topology()]
+-    topology = sorted(topology, key=lambda w: w.transform.location.z)
+-
+-    for waypoint in tqdm(topology):
+-      waypoints = [waypoint]
+-      # Generate waypoints of a road id. Stop when road id differs
+-      nxt = waypoint.next(precision)
+-      if len(nxt) > 0:
+-        nxt = nxt[0]
+-        while nxt.road_id == waypoint.road_id:
+-          waypoints.append(nxt)
+-          nxt = nxt.next(precision)
+-          if len(nxt) > 0:
+-            nxt = nxt[0]
+-          else:
+-            break
++    # Draw every lane in full. The original walked each get_topology() segment with
++    # next(precision)[0] until road_id changed, which (a) never drew lanes that no topology
++    # segment starts on or that the arbitrary [0] branch skipped (up to 64% of lane length missing
++    # on generated maps) and (b) looped forever when the walk never left its road_id (maps G18,
++    # T28). Walking APIs are avoided entirely (previous_until_lane_start segfaults inside CARLA on
++    # some generated maps): sample every lane densely, group by lane, order by s in the lane's
++    # direction of travel (negative lane ids run with +s, positive against it).
++    lane_pts = {}
++    for w in carla_map_local.generate_waypoints(max(precision, 0.1)):
++      if w.lane_type != carla.LaneType.Driving:
++        continue
++      lane_pts.setdefault((w.road_id, w.section_id, w.lane_id), []).append(w)
++    lanes = []
++    for (_road, _section, lane_id), pts in lane_pts.items():
++      pts.sort(key=lambda x: x.s, reverse=lane_id > 0)
++      if len(pts) >= 2:
++        lanes.append(pts)
++    lanes.sort(key=lambda ln: ln[0].transform.location.z)
++
++    for waypoints in tqdm(lanes):
++      waypoint = waypoints[0]
+ 
+       # Draw Shoulders, Parkings and Sidewalks
+       shoulder = [[], []]
+@@ -113,7 +118,9 @@ class MapImage(object):
+       for w in waypoints:
+         # Classify lane types until there are no waypoints by going left
+         l = w.get_left_lane()
+-        while l and l.lane_type != carla.LaneType.Driving:
++        for _ in range(8):  # bounded: non-driving lanes can point back at each other (hang on map G18)
++          if not l or l.lane_type == carla.LaneType.Driving:
++            break
+           if l.lane_type == carla.LaneType.Shoulder:
+             shoulder[0].append(l)
+           if l.lane_type == carla.LaneType.Parking:
+@@ -123,7 +130,9 @@ class MapImage(object):
+           l = l.get_left_lane()
+         # Classify lane types until there are no waypoints by going right
+         r = w.get_right_lane()
+-        while r and r.lane_type != carla.LaneType.Driving:
++        for _ in range(8):  # bounded: non-driving lanes can point back at each other (hang on map G18)
++          if not r or r.lane_type == carla.LaneType.Driving:
++            break
+           if r.lane_type == carla.LaneType.Shoulder:
+             shoulder[1].append(r)
+           if r.lane_type == carla.LaneType.Parking:
+@@ -282,11 +291,15 @@ class MapImage(object):
+     lane_left_side = [MapImage.lateral_shift(w.transform, -w.lane_width * 0.5) for w in wp_list]
+     lane_right_side = [MapImage.lateral_shift(w.transform, w.lane_width * 0.5) for w in wp_list]
+ 
+-    polygon = lane_left_side + list(reversed(lane_right_side))
+-    polygon = [MapImage.world_to_pixel(x, pixels_per_meter_local, world_offset) for x in polygon]
+-
+-    if len(polygon) > 2:
+-      cv.fillPoly(surface, np.array([polygon], dtype=np.int32), 255)
++    # Fill in short overlapping pieces: one polygon for a lane that wraps over itself in 2-D
++    # (spiral / corkscrew ramps) leaves the self-overlapping parts unfilled.
++    piece = 20
++    for i in range(0, max(len(wp_list) - 1, 1), piece):
++      left, right = lane_left_side[i:i + piece + 1], lane_right_side[i:i + piece + 1]
++      polygon = left + list(reversed(right))
++      polygon = [MapImage.world_to_pixel(x, pixels_per_meter_local, world_offset) for x in polygon]
++      if len(polygon) > 2:
++        cv.fillPoly(surface, np.array([polygon], dtype=np.int32), 255)
+ 
+   @staticmethod
+   def lateral_shift(transform, shift):

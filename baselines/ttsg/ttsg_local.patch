@@ -1,0 +1,799 @@
+diff --git a/graph/graph_manager.py b/graph/graph_manager.py
+index 90e7585..fde1f06 100644
+--- a/graph/graph_manager.py
++++ b/graph/graph_manager.py
+@@ -40,8 +40,10 @@ class GraphManager:
+                 return node
+         return None
+ 
+-    def get_intersection_info(self, client, vehicle_manager):
+-        if not self.road_compute:
++    def get_intersection_info(
++        self, client, vehicle_manager, town_filter=None, force=False
++    ):
++        if not self.road_compute and not force:
+             return
+         town_name_to_road_indices = {}
+         node_idx_to_remove = []
+@@ -62,6 +64,8 @@ class GraphManager:
+                 )
+ 
+         for town in town_name_to_road_indices:
++            if town_filter is not None and town != town_filter:
++                continue
+             client.load_map(format_town_name(town))
+             for road_id, node_idx, direction in town_name_to_road_indices[town]:
+                 # Sample point from the road with road id
+@@ -131,11 +135,12 @@ class GraphManager:
+                 ] = num_of_waypoints
+ 
+         # self.graph.remove_nodes_from(node_idx_to_remove)
+-        if self.use_cache and self.cache_dir is not None:
++        if town_filter is None and self.use_cache and self.cache_dir is not None:
+             os.makedirs(self.cache_dir, exist_ok=True)
+             with open(os.path.join(self.cache_dir, "graph.pkl"), "wb") as f:
+                 pickle.dump((self.graph, self.large_junction_dict), f)
+-        self.road_compute = False
++        if town_filter is None:
++            self.road_compute = False
+ 
+     def set_town_name(self, town_name):
+         self.town_name = town_name
+diff --git a/manager/cyclist_manager.py b/manager/cyclist_manager.py
+index c19f931..ab2e67c 100644
+--- a/manager/cyclist_manager.py
++++ b/manager/cyclist_manager.py
+@@ -123,15 +123,6 @@ class CyclistManager:
+             else:
+                 agent.agent.lane_change("right")
+             agent.use_original = True
+-        elif action == "block_the_ego":
+-            # Set the same location as the ego vehicle
+-            destination = self.vehicle_agent[0].destination_waypoint.next(DISTANCE_FOR_ROUTE * 5)[0]
+-            agent.agent.set_destination(
+-                destination.transform.location,
+-                interfere_target=self.vehicle_agent[0],
+-            )
+-            agent.agent.ignore_traffic_lights()
+-            agent.use_original = True
+         elif action == "cross_the_road":
+             find_point = get_different_lane(spawn_point)
+             destination = self.world_manager.get_waypoint_from_location_with_ensure(
+@@ -260,3 +251,5 @@ class CyclistManager:
+ 
+         if len(self.cyclists) > 0:
+             self.world_manager.world.tick()
++        self.cyclists.clear()
++        self.cyclist_agent.clear()
+diff --git a/manager/pedestrian_manager.py b/manager/pedestrian_manager.py
+index cd93ea5..ae42dd4 100644
+--- a/manager/pedestrian_manager.py
++++ b/manager/pedestrian_manager.py
+@@ -238,13 +238,17 @@ class PedestrianManager:
+         self.walker_controller_list = walker_controller_list
+ 
+     def clean(self):
+-        for pedestrian in self.pedestrian_list:
+-            if pedestrian.is_alive:
+-                pedestrian.destroy()
+-
+         for ai_controller in self.ai_controller_list:
+             if ai_controller.is_alive:
+                 ai_controller.stop()
++                ai_controller.destroy()
++
++        for pedestrian in self.pedestrian_list:
++            if pedestrian.is_alive:
++                pedestrian.destroy()
+ 
+         if len(self.pedestrian_list) > 0:
+             self.world_manager.world.tick()
++        self.ai_controller_list.clear()
++        self.pedestrian_list.clear()
++        self.walker_controller_list.clear()
+diff --git a/manager/vehicle_manager.py b/manager/vehicle_manager.py
+index 9845971..4491f4b 100644
+--- a/manager/vehicle_manager.py
++++ b/manager/vehicle_manager.py
+@@ -565,8 +565,6 @@ class VehicleManager:
+             else:
+                 if vehicle.is_alive:
+                     vehicle.apply_control(carla.VehicleControl(brake=1.0))
+-                    if not agent.no_act:
+-                        vehicle.destroy()
+         return all_done
+ 
+     def clean(self):
+@@ -575,3 +573,5 @@ class VehicleManager:
+                 vechile.destroy()
+         if len(self.vehicles) > 0:
+             self.world_manager.world.tick()
++        self.vehicles.clear()
++        self.vehicle_agent.clear()
+diff --git a/misc/create_scene_from_json.py b/misc/create_scene_from_json.py
+index 09def0a..376bd87 100644
+--- a/misc/create_scene_from_json.py
++++ b/misc/create_scene_from_json.py
+@@ -6,9 +6,19 @@ import sys
+ import time
+ 
+ import numpy as np
+-from colorama import Fore, Style
+ from PIL import Image
+ 
++try:
++    from colorama import Fore, Style
++except ImportError:
++    class _NoColor:
++        BRIGHT = ""
++        YELLOW = ""
++        RED = ""
++        RESET_ALL = ""
++
++    Fore = Style = _NoColor()
++
+ sys.path.append(os.path.dirname(os.path.dirname(__file__)))
+ from scene_utils.scene_client import CarlaClient
+ 
+@@ -65,6 +75,12 @@ def parse_args():
+         default="graph_cache",
+         help="The cache directory",
+     )
++    parser.add_argument(
++        "--max-frames",
++        type=int,
++        default=1000,
++        help="Maximum simulation frames before ending the scene",
++    )
+     return parser.parse_args()
+ 
+ 
+@@ -78,7 +94,13 @@ def scene_generation(
+     port=2000,
+     map_folder="maps",
+     return_ego=False,
++    max_frames=1000,
++    prompt_metadata=None,
++    seed=0,
++    image_every=30,
++    capture_images=True,
+ ):
++    create_seed(seed)
+     carla_client = CarlaClient(
+         input_folder=map_folder,
+         host=ip_address,
+@@ -103,7 +125,8 @@ def scene_generation(
+ 
+     if town_name is None:
+         print(f"{Fore.RED}No valid road found{Style.RESET_ALL}")
+-        return
++        carla_client.destroy()
++        return {"success": False, "failure": "no_valid_road"}
+ 
+     print(
+         f"{Style.BRIGHT}{Fore.YELLOW}Spawn information{Style.RESET_ALL}: {town_name}, {road_id}, {direction}"
+@@ -117,36 +140,79 @@ def scene_generation(
+             indent=2,
+         )
+ 
+-    carla_client.load_map(town_name, weather=planning["env"]["weather"])
+-    carla_client.spawn_all_agent(
+-        road_id[0],
+-        agent_planning,
+-        direction=direction,
+-        at_junction=planning["env"]["at_junction"],
+-    )
+-
+     os.makedirs(f"{save_dir}/front_image", exist_ok=True)
+     os.makedirs(f"{save_dir}/bev_image", exist_ok=True)
++    trajectory = {
++        "schema_version": 1,
++        "method": "ttsg",
++        "seed": seed,
++        "prompt_metadata": prompt_metadata or {},
++        "map": {
++            "town": town_name,
++            "selected_road_ids": road_id,
++            "direction": direction,
++            "lane_centerline_points": [],
++        },
++        "steps": [],
++    }
+     try:
++        carla_client.load_map(town_name, weather=planning["env"]["weather"])
++        ego_waypoint = carla_client.spawn_all_agent(
++            road_id[0],
++            agent_planning,
++            direction=direction,
++            at_junction=planning["env"]["at_junction"],
++            capture_sensors=capture_images,
++        )
++        initial_state = carla_client.export_runtime_state()
++        if ego_waypoint is None or len(initial_state["actors"]) < 2:
++            trajectory["success"] = False
++            trajectory["failure"] = "failed_to_spawn_ego_plus_actor"
++            trajectory["steps"].append(initial_state)
++            with open(f"{save_dir}/trajectory_bundle.json", "w") as f:
++                json.dump(trajectory, f)
++            return trajectory
++        trajectory["map"]["lane_centerline_points"] = (
++            carla_client.export_lane_centerlines()
++        )
+         count_frame = 1
+-        while True:
+-            done, data = carla_client.check_finish()
+-            if count_frame > 10:
++        while count_frame <= max_frames:
++            done, data = carla_client.check_finish(
++                capture_sensors=capture_images
++            )
++            trajectory["steps"].append(carla_client.export_runtime_state())
++            if capture_images and count_frame > 10:
+                 for sensor_name, sensor_data in data.items():
+-                    if sensor_data is not None:
++                    if sensor_data is not None and (
++                        count_frame == 11 or count_frame % image_every == 0 or done
++                    ):
+                         try:
+                             Image.fromarray(sensor_data).save(
+                                 f"{save_dir}/{sensor_name}/{count_frame:06d}.png",
+                             )
++                            Image.fromarray(sensor_data).save(
++                                f"{save_dir}/representative_{sensor_name}.png",
++                            )
+                         except Exception as e:
+                             print(str(e))
+             if done:
+                 break
+             count_frame += 1
+             time.sleep(0.02)
+-
+-        carla_client.destroy()
+-    except KeyboardInterrupt:
++        trajectory["frame_count"] = len(trajectory["steps"])
++        trajectory["terminated_by"] = "scenario_done" if done else "max_frames"
++        trajectory["success"] = True
++        with open(f"{save_dir}/trajectory_bundle.json", "w") as f:
++            json.dump(trajectory, f)
++        return trajectory
++    except Exception as e:
++        trajectory["frame_count"] = len(trajectory["steps"])
++        trajectory["success"] = False
++        trajectory["failure"] = f"{type(e).__name__}: {e}"
++        with open(f"{save_dir}/trajectory_bundle.json", "w") as f:
++            json.dump(trajectory, f)
++        raise
++    finally:
+         carla_client.destroy()
+ 
+ 
+@@ -165,4 +231,5 @@ if __name__ == "__main__":
+         port=args.port,
+         map_folder=args.map_folder,
+         return_ego=True,
++        max_frames=args.max_frames,
+     )
+diff --git a/prompt/analysis_exception.py b/prompt/analysis_exception.py
+index 1cecc01..1519c6f 100644
+--- a/prompt/analysis_exception.py
++++ b/prompt/analysis_exception.py
+@@ -1,11 +1,17 @@
++import ast
++import json
++
+ from misc.constant import ACTION, AGENT_TYPE, ROAD_TYPE
+ 
+ 
+ def check_parsable(input):
+     try:
+-        return eval(input)
+-    except Exception:
+-        return "The output can not read as a dictionary in Python.\n"
++        return json.loads(input)
++    except (json.JSONDecodeError, TypeError):
++        try:
++            return ast.literal_eval(input)
++        except (SyntaxError, ValueError):
++            return "The output can not read as a dictionary in Python.\n"
+ 
+ 
+ def check_key_in_dict(input):
+diff --git a/prompt/planning_exception.py b/prompt/planning_exception.py
+index b0aff27..50b13da 100644
+--- a/prompt/planning_exception.py
++++ b/prompt/planning_exception.py
+@@ -1,3 +1,6 @@
++import ast
++import json
++
+ from misc.constant import (
+     ACTION,
+     AGENT_BEHAVIOR,
+@@ -10,9 +13,12 @@ from misc.constant import (
+ 
+ def check_parsable(input):
+     try:
+-        return eval(input)
+-    except Exception:
+-        return "The output can not read as a dictionary in Python.\n"
++        return json.loads(input)
++    except (json.JSONDecodeError, TypeError):
++        try:
++            return ast.literal_eval(input)
++        except (SyntaxError, ValueError):
++            return "The output can not read as a dictionary in Python.\n"
+ 
+ 
+ def check_outside_key(input):
+diff --git a/prompt/retreival_exception.py b/prompt/retreival_exception.py
+index 449839c..cfc2963 100644
+--- a/prompt/retreival_exception.py
++++ b/prompt/retreival_exception.py
+@@ -1,11 +1,17 @@
++import ast
++import json
++
+ from misc.constant import OBJECT_SEARCH_DICT, SIGNAL_SEARCH_DICT
+ 
+ 
+ def check_parsable(input):
+     try:
+-        return eval(input)
+-    except Exception:
+-        return "The output can not read as a dictionary in Python.\n"
++        return json.loads(input)
++    except (json.JSONDecodeError, TypeError):
++        try:
++            return ast.literal_eval(input)
++        except (SyntaxError, ValueError):
++            return "The output can not read as a dictionary in Python.\n"
+ 
+ 
+ def check_length(input):
+diff --git a/scene_utils/scene_client.py b/scene_utils/scene_client.py
+index 0b2a3f7..ffd8d68 100644
+--- a/scene_utils/scene_client.py
++++ b/scene_utils/scene_client.py
+@@ -58,6 +58,7 @@ class CarlaClient:
+         self.bev_image_queue = Queue()
+ 
+         self.json_file = None
++        self.enriched_towns = set()
+ 
+         # Check the left, right, and straight lanes
+         self.graph_manager.get_intersection_info(self, self.vehicle_manager)
+@@ -84,6 +85,11 @@ class CarlaClient:
+ 
+     def load_map(self, map_name, weather="ClearNoon"):
+         if self.world is not None:
++            current_map = self.world.get_map().name.rsplit("/", 1)[-1]
++            if current_map == map_name:
++                if hasattr(carla.WeatherParameters, weather):
++                    self.world.set_weather(getattr(carla.WeatherParameters, weather))
++                return
+             self.clean()
+             self.set_sync_mode(False, set_tm=False)
+         self.world = self.client.load_world(map_name)
+@@ -145,6 +151,8 @@ class CarlaClient:
+ 
+         if self.front_camera is not None or self.bev_camera is not None:
+             self.world.tick()
++        self.front_camera = None
++        self.bev_camera = None
+ 
+     def sort_road_target(self, road_info, required_num_of_waypoints, action_list, road_type_list):
+         score = 0
+@@ -192,6 +200,30 @@ class CarlaClient:
+         if len(road) == 0:
+             return None, None, None, None
+ 
++        candidate_towns = sorted({
++            self.graph_manager.node_id_to_town_road_id(node_id)[0]
++            for node_id, _, _ in road
++        })
++        if candidate_towns:
++            selected_town = candidate_towns[
++                int(np.random.choice(range(len(candidate_towns)), 1).squeeze())
++            ]
++            if selected_town not in self.enriched_towns:
++                self.graph_manager.get_intersection_info(
++                    self, self.vehicle_manager, town_filter=selected_town,
++                    force=True,
++                )
++                self.enriched_towns.add(selected_town)
++            road = [
++                item for item in retrieve_roads(
++                    self.graph_manager.graph, road_condition
++                )
++                if self.graph_manager.node_id_to_town_road_id(item[0])[0]
++                == selected_town
++            ]
++            if not road:
++                return None, None, None, None
++
+         required_num_of_waypoints = self.vehicle_manager.compute_approximate_num_points(
+             agent_type_list, max(road_condition["number_of_lanes"], 1)
+         )
+@@ -289,6 +321,7 @@ class CarlaClient:
+         at_junction=False,
+         ego_agents=None,
+         ego_destination=None,
++        capture_sensors=True,
+     ):
+         if ego_agents is None:
+             ego_waypoint = self.vehicle_manager.spawn_ego_car(
+@@ -314,7 +347,8 @@ class CarlaClient:
+                 cyclist_agents.append(agent)
+ 
+         if ego_waypoint is not None:
+-            self.spawn_ego_monitor()
++            if capture_sensors:
++                self.spawn_ego_monitor()
+             self.vehicle_manager.spawn_other_cars(agent_info, self.vehicle_manager.vehicles[0])
+ 
+             self.pedestrian_manager.set_pos_id_to_waypoints(self.vehicle_manager)
+@@ -328,23 +362,88 @@ class CarlaClient:
+             )
+         return ego_waypoint
+ 
+-    def check_finish(self, timeout=10.0, tick_world=True):
++    def check_finish(self, timeout=10.0, tick_world=True, capture_sensors=True):
+         vehicle_done = self.vehicle_manager.run_step()
+         self.cyclist_manager.run_step()
+         self.pedestrian_manager.run_step()
+         if tick_world:
+             self.world.tick()
+-        if not self.front_image_queue.empty():
++        if capture_sensors and not self.front_image_queue.empty():
+             _, front_image = self.front_image_queue.get(True, timeout)
+         else:
+             front_image = None
+-        if not self.bev_image_queue.empty():
++        if capture_sensors and not self.bev_image_queue.empty():
+             _, bev_image = self.bev_image_queue.get(True, timeout)
+         else:
+             bev_image = None
+         return vehicle_done, {"front_image": front_image, "bev_image": bev_image}
+ 
++    @staticmethod
++    def _actor_state(actor, role):
++        if actor is None or not actor.is_alive:
++            return None
++        transform = actor.get_transform()
++        location = transform.location
++        rotation = transform.rotation
++        velocity = actor.get_velocity()
++        return {
++            "actor_id": actor.id,
++            "role": role,
++            "type_id": actor.type_id,
++            "x": location.x,
++            "y": location.y,
++            "z": location.z,
++            "yaw": rotation.yaw,
++            "pitch": rotation.pitch,
++            "roll": rotation.roll,
++            "velocity_x": velocity.x,
++            "velocity_y": velocity.y,
++            "velocity_z": velocity.z,
++        }
++
++    def export_runtime_state(self):
++        actors = []
++        for index, actor in enumerate(self.vehicle_manager.vehicles):
++            state = self._actor_state(actor, "ego" if index == 0 else f"vehicle_{index}")
++            if state is not None:
++                actors.append(state)
++        for index, actor in enumerate(self.pedestrian_manager.pedestrian_list):
++            state = self._actor_state(actor, f"pedestrian_{index}")
++            if state is not None:
++                actors.append(state)
++        for index, actor in enumerate(self.cyclist_manager.cyclists):
++            state = self._actor_state(actor, f"cyclist_{index}")
++            if state is not None:
++                actors.append(state)
++        snapshot = self.world.get_snapshot()
++        return {
++            "frame": snapshot.frame,
++            "elapsed_seconds": snapshot.timestamp.elapsed_seconds,
++            "actors": actors,
++        }
++
++    def export_lane_centerlines(self, distance=2.0):
++        points = []
++        for waypoint in self.world.get_map().generate_waypoints(distance):
++            transform = waypoint.transform
++            points.append(
++                {
++                    "road_id": waypoint.road_id,
++                    "section_id": waypoint.section_id,
++                    "lane_id": waypoint.lane_id,
++                    "lane_type": str(waypoint.lane_type),
++                    "is_junction": waypoint.is_junction,
++                    "x": transform.location.x,
++                    "y": transform.location.y,
++                    "z": transform.location.z,
++                    "yaw": transform.rotation.yaw,
++                }
++            )
++        return points
++
+     def destroy(self, set_sync=True):
+-        self.clean()
+-        if set_sync:
+-            self.set_sync_mode(False)
++        try:
++            self.clean()
++        finally:
++            if set_sync and self.world is not None:
++                self.set_sync_mode(False)
+diff --git a/text_to_scene.py b/text_to_scene.py
+index e959f89..d862f02 100644
+--- a/text_to_scene.py
++++ b/text_to_scene.py
+@@ -1,14 +1,27 @@
+ import argparse
++import ast
+ import json
+ import os
+ import random
+ 
+-import dotenv
+ import numpy as np
+-from colorama import Fore, Style
+-from openai import OpenAI
+ 
+-from misc.create_scene_from_json import create_seed, scene_generation
++try:
++    import dotenv
++except ImportError:
++    dotenv = None
++
++try:
++    from colorama import Fore, Style
++except ImportError:
++    class _NoColor:
++        BRIGHT = ""
++        GREEN = ""
++        RED = ""
++        RESET_ALL = ""
++
++    Fore = Style = _NoColor()
++
+ from prompt import (
+     SYSTEM_PROMPT,
+     check_analysis_output,
+@@ -24,7 +37,13 @@ from prompt.format import (
+     ROAD_RETREIVAL_FORMAT_WITH_ERROR,
+ )
+ 
+-dotenv.load_dotenv()
++if dotenv is not None:
++    dotenv.load_dotenv()
++
++
++def create_seed(seed=42):
++    random.seed(seed)
++    np.random.seed(seed)
+ 
+ 
+ def parse_args():
+@@ -100,7 +119,7 @@ def parse_args():
+ 
+ def split_planning_response(response):
+     road_condition, agent_info = response.split("---")
+-    return eval(road_condition.strip()), eval(agent_info.strip())
++    return ast.literal_eval(road_condition.strip()), ast.literal_eval(agent_info.strip())
+ 
+ 
+ def text_to_scene(
+@@ -115,11 +134,16 @@ def text_to_scene(
+     cache_dir: str = "graph_cache",
+     return_ego: bool = False,
+     max_retry: int = 3,
++    chat_client=None,
+ ):
+-    chat_client = OpenAI()
++    if chat_client is None:
++        from openai import OpenAI
++
++        chat_client = OpenAI()
+     analysis_success = False
+     analysis_check_output = None
+     analysis_output = None
++    analysis_errors = []
+     count_analysis_retry = 0
+     while not analysis_success and count_analysis_retry < max_retry:
+         if analysis_check_output is None or analysis_output is None:
+@@ -134,15 +158,15 @@ def text_to_scene(
+                 error=analysis_check_output,
+                 previous_output=analysis_output,
+             )
+-        analysis_response = chat_client.chat.completions.create(
+-            model=model_name,
+-            messages=[
+-                {"role": "system", "content": SYSTEM_PROMPT},
+-                {"role": "user", "content": analysis_input},
+-            ],
+-            temperature=0.9,
+-        )
+         try:
++            analysis_response = chat_client.chat.completions.create(
++                model=model_name,
++                messages=[
++                    {"role": "system", "content": SYSTEM_PROMPT},
++                    {"role": "user", "content": analysis_input},
++                ],
++                temperature=0.9,
++            )
+             analysis_output = analysis_response.choices[0].message.content
+             analysis_success, analysis_check_output = check_analysis_output(analysis_output)
+             print(f"{Style.BRIGHT}Analysis input{Style.RESET_ALL}: {analysis_input}")
+@@ -151,6 +175,7 @@ def text_to_scene(
+                 f"{Style.BRIGHT}Analysis check message{Style.RESET_ALL}: {Fore.GREEN + 'success' + Style.RESET_ALL if analysis_success else Fore.RED + analysis_check_output + Style.RESET_ALL}"
+             )
+         except Exception as e:
++            analysis_errors.append(str(e))
+             print(str(e))
+             analysis_output = None
+         count_analysis_retry += 1
+@@ -158,6 +183,7 @@ def text_to_scene(
+     retreival_success = False
+     retreival_check_output = None
+     retreival_output = None
++    retreival_errors = []
+     count_retreival_retry = 0
+     while not retreival_success and count_retreival_retry < max_retry:
+         if retreival_check_output is None or retreival_output is None:
+@@ -174,15 +200,15 @@ def text_to_scene(
+                 error=retreival_check_output,
+                 previous_output=retreival_output,
+             )
+-        retreival_response = chat_client.chat.completions.create(
+-            model=model_name,
+-            messages=[
+-                {"role": "system", "content": SYSTEM_PROMPT},
+-                {"role": "user", "content": retreival_input},
+-            ],
+-            temperature=0.9,
+-        )
+         try:
++            retreival_response = chat_client.chat.completions.create(
++                model=model_name,
++                messages=[
++                    {"role": "system", "content": SYSTEM_PROMPT},
++                    {"role": "user", "content": retreival_input},
++                ],
++                temperature=0.9,
++            )
+             retreival_output = retreival_response.choices[0].message.content
+             retreival_success, retreival_check_output = check_retreival_output(retreival_output)
+             print(f"{Style.BRIGHT}Retreival input{Style.RESET_ALL}: {retreival_input}")
+@@ -190,38 +216,40 @@ def text_to_scene(
+             print(
+                 f"{Style.BRIGHT}Retreival check message{Style.RESET_ALL}: {Fore.GREEN + 'success' + Style.RESET_ALL if retreival_success else Fore.RED + retreival_check_output + Style.RESET_ALL}"
+             )
+-        except Exception:
++        except Exception as e:
++            retreival_errors.append(str(e))
+             retreival_output = None
+         count_retreival_retry += 1
+ 
+     planning_success = False
+     planning_check_output = None
+     planning_output = None
++    planning_errors = []
+     count_planning_retry = 0
+     while not planning_success and count_planning_retry < max_retry:
+         if planning_check_output is None or planning_output is None:
+             planning_input = PLANNING_FORMAT.format(
+                 description=input_prompt,
+                 analysis_context=analysis_output,
+-                return_ego={"True" if return_ego else "False"},
++                return_ego="True" if return_ego else "False",
+             )
+         else:
+             planning_input = PLANNING_FORMAT_WITH_ERROR.format(
+                 description=input_prompt,
+                 analysis_context=analysis_output,
+-                return_ego={"True" if return_ego else "False"},
++                return_ego="True" if return_ego else "False",
+                 error=planning_check_output,
+                 previous_output=planning_output,
+             )
+-        planning_response = chat_client.chat.completions.create(
+-            model=model_name,
+-            messages=[
+-                {"role": "system", "content": SYSTEM_PROMPT},
+-                {"role": "user", "content": planning_input},
+-            ],
+-            temperature=0.9,
+-        )
+         try:
++            planning_response = chat_client.chat.completions.create(
++                model=model_name,
++                messages=[
++                    {"role": "system", "content": SYSTEM_PROMPT},
++                    {"role": "user", "content": planning_input},
++                ],
++                temperature=0.9,
++            )
+             planning_output = planning_response.choices[0].message.content
+             planning_success, planning_check_output = check_planning_output(planning_output)
+             print(f"{Style.BRIGHT}Planning input{Style.RESET_ALL}: {planning_input}")
+@@ -229,28 +257,54 @@ def text_to_scene(
+             print(
+                 f"{Style.BRIGHT}Planning check message{Style.RESET_ALL}: {Fore.GREEN  + 'success' + Style.RESET_ALL if planning_success else Fore.RED  + planning_check_output + Style.RESET_ALL}"
+             )
+-        except Exception:
++        except Exception as e:
++            planning_errors.append(str(e))
+             planning_output = None
+         count_planning_retry += 1
+ 
+     os.makedirs(save_dir, exist_ok=True)
+-    with open(f"{save_dir}/agent_output.json", "w") as f:
+-        json.dump(
+-            {
+-                "analysis": analysis_check_output,
+-                "retreival": retreival_check_output,
+-                "planning": planning_check_output,
++    result = {
++        "analysis": analysis_check_output if analysis_success else None,
++        "retreival": retreival_check_output if retreival_success else None,
++        "planning": planning_check_output if planning_success else None,
++        "raw_outputs": {
++            "analysis": analysis_output,
++            "retreival": retreival_output,
++            "planning": planning_output,
++        },
++        "stage_status": {
++            "analysis": {
++                "success": analysis_success,
++                "attempts": count_analysis_retry,
++                "errors": analysis_errors,
++                "validation": None if analysis_success else analysis_check_output,
+             },
+-            f,
+-            indent=2,
+-        )
++            "retreival": {
++                "success": retreival_success,
++                "attempts": count_retreival_retry,
++                "errors": retreival_errors,
++                "validation": None if retreival_success else retreival_check_output,
++            },
++            "planning": {
++                "success": planning_success,
++                "attempts": count_planning_retry,
++                "errors": planning_errors,
++                "validation": None if planning_success else planning_check_output,
++            },
++        },
++        "success": analysis_success and retreival_success and planning_success,
++    }
++    with open(f"{save_dir}/agent_output.json", "w") as f:
++        json.dump(result, f, indent=2)
+     with open(f"{save_dir}/prompt.txt", "w") as f:
+         f.write(str(input_prompt))
+ 
+-    if not plan_only:
++    if not plan_only and result["success"]:
++        from misc.create_scene_from_json import scene_generation
++
+         scene_generation(
+-            retreival_check_output,
+-            planning_check_output,
++            result["retreival"],
++            result["planning"],
+             save_dir=save_dir,
+             use_cache=use_cache,
+             cache_dir=cache_dir,
+@@ -259,6 +313,7 @@ def text_to_scene(
+             map_folder=map_folder,
+             return_ego=return_ego,
+         )
++    return result
+ 
+ 
+ if __name__ == "__main__":

@@ -1,0 +1,10 @@
+{
+ "id": "Town05_elevation_H04_E67",
+ "category": "Intersection Turns with Adversarial Agents",
+ "prompt": "The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection.",
+ "map_id": "Town05",
+ "town": "Town05",
+ "source_episode": "elevation_H04_E67",
+ "source_group": "elevation",
+ "kind": "stock-town replica"
+}

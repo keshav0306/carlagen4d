@@ -1,0 +1,73 @@
+{
+ "description": "Map-level splits for the data-mixing experiments (RGB-to-BEV segmentation and driving policy). Routes on the same map share its layout, so splitting is done by map, never by route.",
+ "hand_authored": {
+  "train": [
+   "Town01",
+   "Town03",
+   "Town04"
+  ],
+  "val": [
+   "Town02",
+   "Town05"
+  ],
+  "test": [
+   "Town06",
+   "Town07",
+   "Town10HD"
+  ]
+ },
+ "generated": {
+  "train": [
+   "A05",
+   "A08",
+   "A11",
+   "A12",
+   "A13",
+   "A14",
+   "A15",
+   "A16",
+   "A19",
+   "G02",
+   "G04",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G19",
+   "H03",
+   "H05",
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S09",
+   "S10",
+   "T05",
+   "T06",
+   "T08",
+   "T10",
+   "T12",
+   "T13",
+   "T14",
+   "T15",
+   "T18",
+   "T21",
+   "T22",
+   "T23"
+  ],
+  "val": [
+   "A03",
+   "G01",
+   "G03",
+   "H01",
+   "H04",
+   "S01",
+   "T25",
+   "T29"
+  ],
+  "test": []
+ }
+}

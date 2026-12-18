@@ -1,0 +1,42 @@
+[
+ {
+  "name": "Town03_easy_G01_E27_s0",
+  "dir": "controls/stock_towns/episodes/Town03_easy_G01_E27",
+  "town": "Town03",
+  "group": "easy",
+  "source_episode": "easy_G01_E27",
+  "seed": 0
+ },
+ {
+  "name": "Town03_easy_G03_E03_s0",
+  "dir": "controls/stock_towns/episodes/Town03_easy_G03_E03",
+  "town": "Town03",
+  "group": "easy",
+  "source_episode": "easy_G03_E03",
+  "seed": 0
+ },
+ {
+  "name": "Town02_easy_A01_E41_s0",
+  "dir": "controls/stock_towns/episodes/Town02_easy_A01_E41",
+  "town": "Town02",
+  "group": "easy",
+  "source_episode": "easy_A01_E41",
+  "seed": 0
+ },
+ {
+  "name": "Town03_easy_A03_E43_s0",
+  "dir": "controls/stock_towns/episodes/Town03_easy_A03_E43",
+  "town": "Town03",
+  "group": "easy",
+  "source_episode": "easy_A03_E43",
+  "seed": 0
+ },
+ {
+  "name": "Town03_easy_S01_E48_s0",
+  "dir": "controls/stock_towns/episodes/Town03_easy_S01_E48",
+  "town": "Town03",
+  "group": "easy",
+  "source_episode": "easy_S01_E48",
+  "seed": 0
+ }
+]

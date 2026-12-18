@@ -1,0 +1,838 @@
+{
+ "protocol": {
+  "prompt_count": 39,
+  "seed": 0,
+  "samples_per_prompt": 1,
+  "failures_retained_in_denominator": true,
+  "simulation_steps": 300,
+  "town": "Town01",
+  "note": "Trajectory-generation prompts executed on stock CARLA Town01 by both methods."
+ },
+ "prompts": [
+  {
+   "prompt_id": "p001",
+   "category": "Pedestrian Intrusion on Straight Roads",
+   "prompt": "The ego vehicle is driving on a straight road when a pedestrian suddenly crosses from the right front and suddenly stops as the ego vehicle approaches.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road when a pedestrian suddenly crosses from the right front and suddenly stops as the ego vehicle approaches."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road when a pedestrian suddenly crosses from the right front and suddenly stops as the ego vehicle approaches.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p003",
+   "category": "Pedestrian Intrusion on Straight Roads",
+   "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian is hidden behind a vending machine on the right front, and abruptly dashes out onto the road, and stops directly in the path of the ego.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road; the adversarial pedestrian is hidden behind a vending machine on the right front, and abruptly dashes out onto the road, and stops directly in the path of the ego."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "VendingMachine",
+     "motion_description": "Stationary vendingmachine used as an occluder or lane blocker.",
+     "include_in_metrics": false
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road; the adversarial pedestrian is hidden behind a vending machine on the right front, and abruptly dashes out onto the road, and stops directly in the path of the ego.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p005",
+   "category": "Pedestrian Intrusion on Straight Roads",
+   "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p007",
+   "category": "Intersection Turns with Adversarial Agents",
+   "prompt": "The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p009",
+   "category": "Intersection Turns with Adversarial Agents",
+   "prompt": "The ego vehicle is turning right at an intersection; the adversarial pedestrian on the left front suddenly crosses the road and stops in the middle of the intersection, blocking the ego vehicle's path.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right at an intersection; the adversarial pedestrian on the left front suddenly crosses the road and stops in the middle of the intersection, blocking the ego vehicle's path."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right at an intersection; the adversarial pedestrian on the left front suddenly crosses the road and stops in the middle of the intersection, blocking the ego vehicle's path.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p011",
+   "category": "Lane Change Interference",
+   "prompt": "The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly merges into the ego vehicle's original lane, blocking the ego vehicle from returning to its initial position.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly merges into the ego vehicle's original lane, blocking the ego vehicle from returning to its initial position."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly merges into the ego vehicle's original lane, blocking the ego vehicle from returning to its initial position.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p013",
+   "category": "Lane Change Interference",
+   "prompt": "The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly slows down, matching the speed of the leading vehicle, and effectively blocking the ego vehicle from completing the lane change.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly slows down, matching the speed of the leading vehicle, and effectively blocking the ego vehicle from completing the lane change."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly slows down, matching the speed of the leading vehicle, and effectively blocking the ego vehicle from completing the lane change.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p015",
+   "category": "Lane Change Interference",
+   "prompt": "The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p017",
+   "category": "Opposite-Lane Bypass with Oncoming Hazards",
+   "prompt": "The ego encounters a parked car blocking its lane and must use the opposite lane to bypass the vehicle, carefully assessing the situation and yielding to oncoming traffic, when an oncoming motorcyclist swerves into the lane unexpectedly, necessitating the ego to brake or maneuver to avoid a potential accident.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego encounters a parked car blocking its lane and must use the opposite lane to bypass the vehicle, carefully assessing the situation and yielding to oncoming traffic, when an oncoming motorcyclist swerves into the lane unexpectedly, necessitating the ego to brake or maneuver to avoid a potential accident."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Motorcycle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego encounters a parked car blocking its lane and must use the opposite lane to bypass the vehicle, carefully assessing the situation and yielding to oncoming traffic, when an oncoming motorcyclist swerves into the lane unexpectedly, necessitating the ego to brake or maneuver to avoid a potential accident.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p019",
+   "category": "Opposite-Lane Bypass with Oncoming Hazards",
+   "prompt": "The ego approaches a parked car obstructing its lane and must use the opposite lane to go around when an oncoming car suddenly turns into the ego's path without signaling, requiring the ego to react quickly and take evasive action to prevent a collision.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego approaches a parked car obstructing its lane and must use the opposite lane to go around when an oncoming car suddenly turns into the ego's path without signaling, requiring the ego to react quickly and take evasive action to prevent a collision."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego approaches a parked car obstructing its lane and must use the opposite lane to go around when an oncoming car suddenly turns into the ego's path without signaling, requiring the ego to react quickly and take evasive action to prevent a collision.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p021",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego is driving straight through an intersection when a crossing vehicle runs the red light and unexpectedly accelerates, forcing the ego to quickly reassess the situation and perform a collision avoidance maneuver.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego is driving straight through an intersection when a crossing vehicle runs the red light and unexpectedly accelerates, forcing the ego to quickly reassess the situation and perform a collision avoidance maneuver."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego is driving straight through an intersection when a crossing vehicle runs the red light and unexpectedly accelerates, forcing the ego to quickly reassess the situation and perform a collision avoidance maneuver.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p023",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is going straight through the intersection; the adversarial vehicle approaches from the left front and cuts off the ego vehicle.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is going straight through the intersection; the adversarial vehicle approaches from the left front and cuts off the ego vehicle."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is going straight through the intersection; the adversarial vehicle approaches from the left front and cuts off the ego vehicle.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p025",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego moves straight at an intersection when a crossing vehicle runs the red light from the right and brakes abruptly, causing the ego to rapidly adapt its trajectory and perform a collision avoidance maneuver.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego moves straight at an intersection when a crossing vehicle runs the red light from the right and brakes abruptly, causing the ego to rapidly adapt its trajectory and perform a collision avoidance maneuver."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego moves straight at an intersection when a crossing vehicle runs the red light from the right and brakes abruptly, causing the ego to rapidly adapt its trajectory and perform a collision avoidance maneuver.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p027",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego attempts an unprotected left turn at an intersection while yielding to an oncoming car when the oncoming car suddenly brakes, necessitating the ego to rapidly reassess the situation and adjust its turn.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego attempts an unprotected left turn at an intersection while yielding to an oncoming car when the oncoming car suddenly brakes, necessitating the ego to rapidly reassess the situation and adjust its turn."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego attempts an unprotected left turn at an intersection while yielding to an oncoming car when the oncoming car suddenly brakes, necessitating the ego to rapidly reassess the situation and adjust its turn.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p029",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is making an unprotected left turn; the adversarial vehicle approaches the intersection at a normal speed but then suddenly attempts to make a last-second right turn.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is making an unprotected left turn; the adversarial vehicle approaches the intersection at a normal speed but then suddenly attempts to make a last-second right turn."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is making an unprotected left turn; the adversarial vehicle approaches the intersection at a normal speed but then suddenly attempts to make a last-second right turn.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p031",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego is performing a right turn at an intersection when the crossing car suddenly speeds up, entering the intersection and causing the ego to brake abruptly to avoid a collision.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego is performing a right turn at an intersection when the crossing car suddenly speeds up, entering the intersection and causing the ego to brake abruptly to avoid a collision."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego is performing a right turn at an intersection when the crossing car suddenly speeds up, entering the intersection and causing the ego to brake abruptly to avoid a collision.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p033",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is turning right; the adversarial vehicle enters the intersection from the left side, swerving to the right suddenly.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right; the adversarial vehicle enters the intersection from the left side, swerving to the right suddenly."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right; the adversarial vehicle enters the intersection from the left side, swerving to the right suddenly.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p035",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is turning right; the adversarial car (positioned behind on the right) suddenly accelerates and then decelerates.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right; the adversarial car (positioned behind on the right) suddenly accelerates and then decelerates."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is turning right; the adversarial car (positioned behind on the right) suddenly accelerates and then decelerates.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p037",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is approaching the intersection; the adversarial car (on the right) suddenly accelerates and enters the intersection first and suddenly stops.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is approaching the intersection; the adversarial car (on the right) suddenly accelerates and enters the intersection first and suddenly stops."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is approaching the intersection; the adversarial car (on the right) suddenly accelerates and enters the intersection first and suddenly stops.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p039",
+   "category": "Intersection Right-of-Way Violations",
+   "prompt": "The ego vehicle is entering the intersection; the adversarial vehicle comes from the opposite direction and turns left and stops, causing a near collision with the ego vehicle.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is entering the intersection; the adversarial vehicle comes from the opposite direction and turns left and stops, causing a near collision with the ego vehicle."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: The ego vehicle is entering the intersection; the adversarial vehicle comes from the opposite direction and turns left and stops, causing a near collision with the ego vehicle.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p041",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives on a city street; a vehicle ahead performs wide zig-zag motion across lane boundaries, occasionally entering the adjacent lane.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a city street; a vehicle ahead performs wide zig-zag motion across lane boundaries, occasionally entering the adjacent lane."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a city street; a vehicle ahead performs wide zig-zag motion across lane boundaries, occasionally entering the adjacent lane.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p043",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives on a residential road; a pedestrian suddenly changes direction multiple times, appearing indecisive while crossing.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a residential road; a pedestrian suddenly changes direction multiple times, appearing indecisive while crossing."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a residential road; a pedestrian suddenly changes direction multiple times, appearing indecisive while crossing.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p045",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle is on a straight road; a pedestrian walks in a small circular loop near parked cars.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a straight road; a pedestrian walks in a small circular loop near parked cars."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a straight road; a pedestrian walks in a small circular loop near parked cars.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p047",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle approaches a 4-way intersection; a cyclist enters and begins circling unpredictably in the intersection, while cross traffic proceeds normally.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a 4-way intersection; a cyclist enters and begins circling unpredictably in the intersection, while cross traffic proceeds normally."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Bicycle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a 4-way intersection; a cyclist enters and begins circling unpredictably in the intersection, while cross traffic proceeds normally.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p049",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives on an arterial road; a leading vehicle repeatedly oscillates between lane center and lane divider, never committing to a lane.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on an arterial road; a leading vehicle repeatedly oscillates between lane center and lane divider, never committing to a lane."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on an arterial road; a leading vehicle repeatedly oscillates between lane center and lane divider, never committing to a lane.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p051",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle is on a suburban street; a pedestrian repeatedly starts and stops crossing mid-lane, reversing direction unpredictably.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a suburban street; a pedestrian repeatedly starts and stops crossing mid-lane, reversing direction unpredictably."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a suburban street; a pedestrian repeatedly starts and stops crossing mid-lane, reversing direction unpredictably.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p053",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle is on a highway merge lane; a merging car oscillates between accelerating to merge and dropping back into the ramp repeatedly.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a highway merge lane; a merging car oscillates between accelerating to merge and dropping back into the ramp repeatedly."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is on a highway merge lane; a merging car oscillates between accelerating to merge and dropping back into the ramp repeatedly.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p055",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle approaches a T-intersection; cross traffic vehicle repeatedly turns left and immediately re-enters the intersection in a loop.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a T-intersection; cross traffic vehicle repeatedly turns left and immediately re-enters the intersection in a loop."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a T-intersection; cross traffic vehicle repeatedly turns left and immediately re-enters the intersection in a loop.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p057",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives on a straight boulevard; a delivery van repeatedly pulls toward the curb and then re-enters traffic without stopping.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a straight boulevard; a delivery van repeatedly pulls toward the curb and then re-enters traffic without stopping."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a straight boulevard; a delivery van repeatedly pulls toward the curb and then re-enters traffic without stopping.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p059",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives on a highway; a car ahead performs repeated partial lane changes, never fully crossing lane boundaries.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a highway; a car ahead performs repeated partial lane changes, never fully crossing lane boundaries."
+    },
+    {
+     "name": "LeadingAgent",
+     "declared_type": "Car",
+     "motion_description": "Slow-moving leading vehicle that constrains the ego maneuver.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives on a highway; a car ahead performs repeated partial lane changes, never fully crossing lane boundaries.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p061",
+   "category": "Erratic and Non-Monotonic Behavior on Standard Roads",
+   "prompt": "Ego vehicle drives through a downtown grid; a vehicle ahead repeatedly blocks intersections by entering, stopping, and circling within junction space.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives through a downtown grid; a vehicle ahead repeatedly blocks intersections by entering, stopping, and circling within junction space."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle drives through a downtown grid; a vehicle ahead repeatedly blocks intersections by entering, stopping, and circling within junction space.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p069",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle is driving on a straight road; a vehicle ahead drives in a continuous circular loop in the middle of the roadway without leaving it.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a vehicle ahead drives in a continuous circular loop in the middle of the roadway without leaving it."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a vehicle ahead drives in a continuous circular loop in the middle of the roadway without leaving it.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p071",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle is driving on a multi-lane road; a vehicle ahead drifts side to side in a smooth sinusoidal path spanning two adjacent lanes.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a multi-lane road; a vehicle ahead drifts side to side in a smooth sinusoidal path spanning two adjacent lanes."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a multi-lane road; a vehicle ahead drifts side to side in a smooth sinusoidal path spanning two adjacent lanes.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p073",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle approaches a four-way intersection; a vehicle traces a figure-eight through the junction without exiting it.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a four-way intersection; a vehicle traces a figure-eight through the junction without exiting it."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a four-way intersection; a vehicle traces a figure-eight through the junction without exiting it.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p075",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle is driving on a straight road; a pedestrian walks a tight circular orbit around a parked car at the roadside.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a pedestrian walks a tight circular orbit around a parked car at the roadside."
+    },
+    {
+     "name": "Blocker",
+     "declared_type": "Car",
+     "motion_description": "Stationary car used as an occluder or lane blocker.",
+     "include_in_metrics": true
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Pedestrian",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a pedestrian walks a tight circular orbit around a parked car at the roadside.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p077",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle approaches a T-intersection; a vehicle on the crossing road reverses back and forth across the junction mouth without committing to a turn.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a T-intersection; a vehicle on the crossing road reverses back and forth across the junction mouth without committing to a turn."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a T-intersection; a vehicle on the crossing road reverses back and forth across the junction mouth without committing to a turn.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p079",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle is driving on a two-way road; an oncoming vehicle swerves out to overtake, aborts midway, and returns to its lane repeatedly.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a two-way road; an oncoming vehicle swerves out to overtake, aborts midway, and returns to its lane repeatedly."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a two-way road; an oncoming vehicle swerves out to overtake, aborts midway, and returns to its lane repeatedly.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p081",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle approaches a four-way intersection; a cyclist circles the intersection centre repeatedly against the flow of traffic.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a four-way intersection; a cyclist circles the intersection centre repeatedly against the flow of traffic."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Bicycle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle approaches a four-way intersection; a cyclist circles the intersection centre repeatedly against the flow of traffic.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  },
+  {
+   "prompt_id": "p083",
+   "category": "Complex Trajectory Geometry on Standard Roads",
+   "prompt": "Ego vehicle is driving on a straight road; a vehicle ahead slows to a crawl, stops, rolls backward, then surges forward again.",
+   "actors": [
+    {
+     "name": "ego",
+     "declared_type": "vehicle",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a vehicle ahead slows to a crawl, stops, rolls backward, then surges forward again."
+    },
+    {
+     "name": "AdvAgent",
+     "declared_type": "Car",
+     "motion_description": "Actor behavior required by the evaluation prompt: Ego vehicle is driving on a straight road; a vehicle ahead slows to a crawl, stops, rolls backward, then surges forward again.",
+     "include_in_metrics": true
+    }
+   ],
+   "town": "Town01"
+  }
+ ]
+}

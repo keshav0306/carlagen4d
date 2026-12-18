@@ -1,0 +1,10 @@
+{
+ "id": "Town05_elevation_T29_E70",
+ "category": "Pedestrian Intrusion on Straight Roads",
+ "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian appears from a driveway on the left and suddenly stops and walks diagonally.",
+ "map_id": "Town05",
+ "town": "Town05",
+ "source_episode": "elevation_T29_E70",
+ "source_group": "elevation",
+ "kind": "stock-town replica"
+}

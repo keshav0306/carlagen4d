@@ -1,0 +1,362 @@
+[
+ {
+  "name": "easy_G01_E27_s0",
+  "dir": "episodes/easy_G01_E27",
+  "group": "easy",
+  "map": "G01",
+  "episode": "E27",
+  "seed": 0
+ },
+ {
+  "name": "easy_G03_E03_s0",
+  "dir": "episodes/easy_G03_E03",
+  "group": "easy",
+  "map": "G03",
+  "episode": "E03",
+  "seed": 0
+ },
+ {
+  "name": "easy_A01_E41_s0",
+  "dir": "episodes/easy_A01_E41",
+  "group": "easy",
+  "map": "A01",
+  "episode": "E41",
+  "seed": 0
+ },
+ {
+  "name": "easy_A03_E43_s0",
+  "dir": "episodes/easy_A03_E43",
+  "group": "easy",
+  "map": "A03",
+  "episode": "E43",
+  "seed": 0
+ },
+ {
+  "name": "easy_S01_E48_s0",
+  "dir": "episodes/easy_S01_E48",
+  "group": "easy",
+  "map": "S01",
+  "episode": "E48",
+  "seed": 0
+ },
+ {
+  "name": "junction_T01_E71_s0",
+  "dir": "episodes/junction_T01_E71",
+  "group": "junction",
+  "map": "T01",
+  "episode": "E71",
+  "seed": 0
+ },
+ {
+  "name": "junction_T04_E72_s0",
+  "dir": "episodes/junction_T04_E72",
+  "group": "junction",
+  "map": "T04",
+  "episode": "E72",
+  "seed": 0
+ },
+ {
+  "name": "junction_T20_E79_s0",
+  "dir": "episodes/junction_T20_E79",
+  "group": "junction",
+  "map": "T20",
+  "episode": "E79",
+  "seed": 0
+ },
+ {
+  "name": "junction_T25_E82_s0",
+  "dir": "episodes/junction_T25_E82",
+  "group": "junction",
+  "map": "T25",
+  "episode": "E82",
+  "seed": 0
+ },
+ {
+  "name": "junction_T32_E95_s0",
+  "dir": "episodes/junction_T32_E95",
+  "group": "junction",
+  "map": "T32",
+  "episode": "E95",
+  "seed": 0
+ },
+ {
+  "name": "elevation_H01_E59_s0",
+  "dir": "episodes/elevation_H01_E59",
+  "group": "elevation",
+  "map": "H01",
+  "episode": "E59",
+  "seed": 0
+ },
+ {
+  "name": "elevation_H02_E105_s0",
+  "dir": "episodes/elevation_H02_E105",
+  "group": "elevation",
+  "map": "H02",
+  "episode": "E105",
+  "seed": 0
+ },
+ {
+  "name": "elevation_H04_E67_s0",
+  "dir": "episodes/elevation_H04_E67",
+  "group": "elevation",
+  "map": "H04",
+  "episode": "E67",
+  "seed": 0
+ },
+ {
+  "name": "elevation_T03_E69_s0",
+  "dir": "episodes/elevation_T03_E69",
+  "group": "elevation",
+  "map": "T03",
+  "episode": "E69",
+  "seed": 0
+ },
+ {
+  "name": "elevation_T29_E70_s0",
+  "dir": "episodes/elevation_T29_E70",
+  "group": "elevation",
+  "map": "T29",
+  "episode": "E70",
+  "seed": 0
+ },
+ {
+  "name": "easy_G01_E27_s1",
+  "dir": "episodes/easy_G01_E27",
+  "group": "easy",
+  "map": "G01",
+  "episode": "E27",
+  "seed": 1
+ },
+ {
+  "name": "easy_G03_E03_s1",
+  "dir": "episodes/easy_G03_E03",
+  "group": "easy",
+  "map": "G03",
+  "episode": "E03",
+  "seed": 1
+ },
+ {
+  "name": "easy_A01_E41_s1",
+  "dir": "episodes/easy_A01_E41",
+  "group": "easy",
+  "map": "A01",
+  "episode": "E41",
+  "seed": 1
+ },
+ {
+  "name": "easy_A03_E43_s1",
+  "dir": "episodes/easy_A03_E43",
+  "group": "easy",
+  "map": "A03",
+  "episode": "E43",
+  "seed": 1
+ },
+ {
+  "name": "easy_S01_E48_s1",
+  "dir": "episodes/easy_S01_E48",
+  "group": "easy",
+  "map": "S01",
+  "episode": "E48",
+  "seed": 1
+ },
+ {
+  "name": "junction_T01_E71_s1",
+  "dir": "episodes/junction_T01_E71",
+  "group": "junction",
+  "map": "T01",
+  "episode": "E71",
+  "seed": 1
+ },
+ {
+  "name": "junction_T04_E72_s1",
+  "dir": "episodes/junction_T04_E72",
+  "group": "junction",
+  "map": "T04",
+  "episode": "E72",
+  "seed": 1
+ },
+ {
+  "name": "junction_T20_E79_s1",
+  "dir": "episodes/junction_T20_E79",
+  "group": "junction",
+  "map": "T20",
+  "episode": "E79",
+  "seed": 1
+ },
+ {
+  "name": "junction_T25_E82_s1",
+  "dir": "episodes/junction_T25_E82",
+  "group": "junction",
+  "map": "T25",
+  "episode": "E82",
+  "seed": 1
+ },
+ {
+  "name": "junction_T32_E95_s1",
+  "dir": "episodes/junction_T32_E95",
+  "group": "junction",
+  "map": "T32",
+  "episode": "E95",
+  "seed": 1
+ },
+ {
+  "name": "elevation_H01_E59_s1",
+  "dir": "episodes/elevation_H01_E59",
+  "group": "elevation",
+  "map": "H01",
+  "episode": "E59",
+  "seed": 1
+ },
+ {
+  "name": "elevation_H02_E105_s1",
+  "dir": "episodes/elevation_H02_E105",
+  "group": "elevation",
+  "map": "H02",
+  "episode": "E105",
+  "seed": 1
+ },
+ {
+  "name": "elevation_H04_E67_s1",
+  "dir": "episodes/elevation_H04_E67",
+  "group": "elevation",
+  "map": "H04",
+  "episode": "E67",
+  "seed": 1
+ },
+ {
+  "name": "elevation_T03_E69_s1",
+  "dir": "episodes/elevation_T03_E69",
+  "group": "elevation",
+  "map": "T03",
+  "episode": "E69",
+  "seed": 1
+ },
+ {
+  "name": "elevation_T29_E70_s1",
+  "dir": "episodes/elevation_T29_E70",
+  "group": "elevation",
+  "map": "T29",
+  "episode": "E70",
+  "seed": 1
+ },
+ {
+  "name": "easy_G01_E27_s2",
+  "dir": "episodes/easy_G01_E27",
+  "group": "easy",
+  "map": "G01",
+  "episode": "E27",
+  "seed": 2
+ },
+ {
+  "name": "easy_G03_E03_s2",
+  "dir": "episodes/easy_G03_E03",
+  "group": "easy",
+  "map": "G03",
+  "episode": "E03",
+  "seed": 2
+ },
+ {
+  "name": "easy_A01_E41_s2",
+  "dir": "episodes/easy_A01_E41",
+  "group": "easy",
+  "map": "A01",
+  "episode": "E41",
+  "seed": 2
+ },
+ {
+  "name": "easy_A03_E43_s2",
+  "dir": "episodes/easy_A03_E43",
+  "group": "easy",
+  "map": "A03",
+  "episode": "E43",
+  "seed": 2
+ },
+ {
+  "name": "easy_S01_E48_s2",
+  "dir": "episodes/easy_S01_E48",
+  "group": "easy",
+  "map": "S01",
+  "episode": "E48",
+  "seed": 2
+ },
+ {
+  "name": "junction_T01_E71_s2",
+  "dir": "episodes/junction_T01_E71",
+  "group": "junction",
+  "map": "T01",
+  "episode": "E71",
+  "seed": 2
+ },
+ {
+  "name": "junction_T04_E72_s2",
+  "dir": "episodes/junction_T04_E72",
+  "group": "junction",
+  "map": "T04",
+  "episode": "E72",
+  "seed": 2
+ },
+ {
+  "name": "junction_T20_E79_s2",
+  "dir": "episodes/junction_T20_E79",
+  "group": "junction",
+  "map": "T20",
+  "episode": "E79",
+  "seed": 2
+ },
+ {
+  "name": "junction_T25_E82_s2",
+  "dir": "episodes/junction_T25_E82",
+  "group": "junction",
+  "map": "T25",
+  "episode": "E82",
+  "seed": 2
+ },
+ {
+  "name": "junction_T32_E95_s2",
+  "dir": "episodes/junction_T32_E95",
+  "group": "junction",
+  "map": "T32",
+  "episode": "E95",
+  "seed": 2
+ },
+ {
+  "name": "elevation_H01_E59_s2",
+  "dir": "episodes/elevation_H01_E59",
+  "group": "elevation",
+  "map": "H01",
+  "episode": "E59",
+  "seed": 2
+ },
+ {
+  "name": "elevation_H02_E105_s2",
+  "dir": "episodes/elevation_H02_E105",
+  "group": "elevation",
+  "map": "H02",
+  "episode": "E105",
+  "seed": 2
+ },
+ {
+  "name": "elevation_H04_E67_s2",
+  "dir": "episodes/elevation_H04_E67",
+  "group": "elevation",
+  "map": "H04",
+  "episode": "E67",
+  "seed": 2
+ },
+ {
+  "name": "elevation_T03_E69_s2",
+  "dir": "episodes/elevation_T03_E69",
+  "group": "elevation",
+  "map": "T03",
+  "episode": "E69",
+  "seed": 2
+ },
+ {
+  "name": "elevation_T29_E70_s2",
+  "dir": "episodes/elevation_T29_E70",
+  "group": "elevation",
+  "map": "T29",
+  "episode": "E70",
+  "seed": 2
+ }
+]

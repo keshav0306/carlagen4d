@@ -1,0 +1,252 @@
+[
+ {
+  "id": "A02",
+  "set": "base",
+  "prompt": "A rectangular 3x2 block grid with the right boundary replaced by an inward curving semicircular road forming a bulge into the grid."
+ },
+ {
+  "id": "A03",
+  "set": "base",
+  "prompt": "A square outer loop where each corner is rounded using quarter-circle arcs and an inner 2x2 grid is connected to the loop."
+ },
+ {
+  "id": "A07",
+  "set": "base",
+  "prompt": "A 4x4 grid where the four corners are replaced by inward quarter-circle cutouts creating a rounded plaza shape."
+ },
+ {
+  "id": "G06",
+  "set": "base",
+  "prompt": "A city layout with an outer loop and a 2x3 grid where the last column is merged into a large block spanning both rows."
+ },
+ {
+  "id": "G12",
+  "set": "base",
+  "prompt": "A T-shaped road network where each arm of the T contains a row of 3 rectangular blocks."
+ },
+ {
+  "id": "G13",
+  "set": "base",
+  "prompt": "An L-shaped city layout with block grids only on the horizontal and vertical arms of the L."
+ },
+ {
+  "id": "H01",
+  "set": "base",
+  "prompt": "A 3x3 grid of city blocks on a hillside that rises steadily by about 12 m from the south edge to the north edge, with signalized four-way junctions and two-way roads between the blocks. Build the height changes with road elevation (z): keep every junction level, keep grades below 7%, and use ordinary two-way town roads with sidewalks."
+ },
+ {
+  "id": "S04",
+  "set": "base",
+  "prompt": "An outer rectangular loop where the left and right edges are straight but the top edge is a wide S-shaped curve."
+ },
+ {
+  "id": "T05",
+  "set": "base",
+  "prompt": "An L-shaped city layout where each block forms a 3x3 grid."
+ },
+ {
+  "id": "T13",
+  "set": "base",
+  "prompt": "A spiral parking structure connected directly to city streets."
+ },
+ {
+  "id": "T21",
+  "set": "base",
+  "prompt": "An elevated spiral bridge that crosses over itself."
+ },
+ {
+  "id": "T22",
+  "set": "base",
+  "prompt": "A 7-way plaza intersection."
+ },
+ {
+  "id": "T23",
+  "set": "base",
+  "prompt": "A city with alternating wide and narrow blocks and undersized junctions."
+ },
+ {
+  "id": "c001",
+  "set": "complex",
+  "prompt": "A four-level directional stack interchange where a north-south freeway (two lanes per direction) and an east-west freeway (two lanes per direction) cross at grade-separated levels 0 m and 24 m; between them, four single-lane one-way directional ramps -- northbound-to-eastbound, eastbound-to-southbound, southbound-to-westbound, westbound-to-northbound -- each occupy their own level at 6 m, 12 m, 18 m and 24 m respectively (not loops: each ramp peels directly off its origin freeway and swoops into its destination freeway with an 80 m radius, keeping at least 5 m vertical clearance from every level it crosses). Each freeway is level (0 m or 24 m) for at least 100 m on both sides of the interchange before any grade change."
+ },
+ {
+  "id": "c002",
+  "set": "complex",
+  "prompt": "A single-point urban interchange: a four-lane-per-direction freeway passes underneath at -7 m elevation on a 160 m sunken section, while a two-lane-per-direction surface arterial crosses above it through one single large junction footprint about 70 m across, into which both directions' left-turn movements from the cross street are routed simultaneously (the two opposing left-turn lanes cross each other inside the single junction rather than at two separate signals). The arterial has dedicated left-turn lanes widening from 60 m before the junction and the freeway's on/off ramps join it via four loop-free diagonal ramps landing at the junction's four corners."
+ },
+ {
+  "id": "c003",
+  "set": "complex",
+  "prompt": "Two trumpet interchanges 400 m apart, each formed by a two-lane highway meeting a two-lane arterial: one loop ramp of 45 m radius handles one turning movement and a single directional ramp handles the other, and each trumpet's arterial stem runs into a shared two-lane collector-distributor road that connects the two trumpets in a straight line, meeting each stem at a T-junction. The highway continues straight through both trumpets uninterrupted; each loop ramp's origin/destination points are 120 m apart along the highway."
+ },
+ {
+  "id": "c004",
+  "set": "complex",
+  "prompt": "A concentric city with three ring roads at radii 60 m, 120 m and 180 m, driven clockwise, counter-clockwise and clockwise respectively (each ring strictly one-way, alternating by ring), connected by 6 straight two-way radial spokes at 60-degree spacing that cross all three rings at plain junctions (18 ring-junctions total). Every ring widens from one to two lanes over a 20 m taper on both sides of each spoke crossing and narrows back to one lane between spokes."
+ },
+ {
+  "id": "c005",
+  "set": "complex",
+  "prompt": "Two mini-roundabouts of 25 m radius, 220 m apart, joined by a single straight two-lane two-way link road entering both roundabouts as one arm each; each roundabout additionally has 3 external two-way spoke arms at 90-degree spacing (excluding the link arm), so each roundabout is a 4-arm roundabout, for 6 external spokes total plus the shared link."
+ },
+ {
+  "id": "c006",
+  "set": "complex",
+  "prompt": "A 4x4 orthogonal grid of streets spaced 100 m apart (one lane per direction), cut by a first diagonal avenue (two lanes per direction) running at 30 degrees to the grid axis clear across the whole grid, which turns each of the 4 grid crossings it passes through into a 5-way junction; a second diagonal avenue (also two lanes per direction) runs at 60 degrees to the grid axis and crosses the first diagonal avenue at exactly one point away from any grid crossing, forming a single isolated 6-way junction there; every other grid crossing remains an ordinary 4-way junction."
+ },
+ {
+  "id": "c007",
+  "set": "complex",
+  "prompt": "A two-lane trunk road heads east for 150 m and forks into two branches 30 degrees apart; 100 m later each of those branches forks again, 25 degrees apart, alternating so the north branch's fork leans further north and the south branch's fork leans further south; 90 m later each of those 4 branches forks a third time at 20 degrees, giving 8 tips in total. The 8 tips are joined, in tip order, by an irregular closed perimeter loop whose 8 segments have different lengths (ranging 40-140 m) rather than a regular polygon, so the loop only touches leaf tips and never an internal fork."
+ },
+ {
+  "id": "c009",
+  "set": "complex",
+  "prompt": "Three roundabouts of 20 m radius arranged in a straight line 180 m apart, where each adjacent pair is connected not by one link road but by two parallel one-lane one-way link roads 15 m apart (one carrying traffic in each direction), so each pair forms a narrow lens-shaped loop between the roundabouts; the two end roundabouts each additionally have 2 external two-way spokes at 90 degrees to the chain axis."
+ },
+ {
+  "id": "c010",
+  "set": "complex",
+  "prompt": "A single interchange zone where three roads occupy three simultaneous grade levels: an east-west freeway (two lanes per direction) stays level at 0 m; a north-south local street (one lane per direction) descends to -5.5 m over 110 m to duck under the freeway with 5.5 m clearance and climbs back over 110 m on the far side; a second north-south road (two lanes per direction), running parallel to the local street and offset 30 m east of it, climbs to +5.5 m over 110 m to pass over the freeway with 5.5 m clearance and descends over 110 m on the far side. The local street and the second north-south road never cross each other."
+ },
+ {
+  "id": "c011",
+  "set": "complex",
+  "prompt": "A 2x2 grid of 100 m blocks (axis-aligned) and a separate 2x3 grid of 90 m blocks rotated 30 degrees, sharing exactly one corner junction where they touch: at that shared point, two arms from the axis-aligned grid (at 0 and 90 degrees) and two arms from the rotated grid (at 30 and 120 degrees) all meet in a single 4-way junction with two non-orthogonal pairs of arms. Away from that single shared point, the two grids do not touch or overlap anywhere."
+ },
+ {
+  "id": "c012",
+  "set": "complex",
+  "prompt": "Three closed square loop roads, nested concentrically: outer 300 m square at 0 degrees rotation, middle 200 m square rotated 15 degrees, inner 100 m square rotated 30 degrees, each one lane per direction. Four radial spoke roads (at true north, east, south, west of the outermost loop) run inward, each bending by 15 degrees exactly where it crosses the middle loop and another 15 degrees where it meets the inner loop, so every spoke stays perpendicular to whichever loop it is currently crossing; outer and middle crossings are plain 4-way junctions, inner crossings are T-junctions (spokes stop at the inner loop)."
+ },
+ {
+  "id": "c013",
+  "set": "complex",
+  "prompt": "A continuous-flow intersection: two two-lane-per-direction arterials cross at a central four-way junction, but on each arterial approach, the left-turn lane crosses to the far side of the oncoming lanes at a displaced crossover junction 90 m before the main junction (crossing at 15 degrees over a 30 m taper), so left-turning traffic runs alongside oncoming traffic on what was the opposite side until it reaches the main junction, where it turns left without conflicting with through traffic. All four approaches have this displaced crossover, giving 4 crossover junctions plus the 1 main junction (5 junctions total)."
+ },
+ {
+  "id": "n004",
+  "set": "novel",
+  "prompt": "A lasso: a two-lane two-way road starts heading east, runs 220 m, then sweeps through a 300-degree loop of 55 m radius to the north and comes back to cross its own straight section at a level four-way junction about 70 m from the start, continuing 60 m beyond it to an open map edge. The road's start is also an open map edge."
+ },
+ {
+  "id": "n005",
+  "set": "novel",
+  "prompt": "A paired-arm junction: three two-lane two-way roads approach one central junction, but each of them splits 80 m before the centre into two one-way carriageways 20 degrees apart (one inbound, one outbound), so the junction itself has six one-way arms at bearings 0, 20, 120, 140, 240 and 260 degrees. Use a 35 m junction radius so the shallow pairs do not overlap; the three two-way roads run 150 m out and are tied by a triangular outer loop of straight roads."
+ },
+ {
+  "id": "n022",
+  "set": "novel",
+  "prompt": "A trapezoid chain: two straight parallel east-west streets 100 m apart, 500 m long, joined by five cross streets that alternate between leaning 30 degrees east and 30 degrees west, so the blocks between them alternate between wide-top and wide-bottom trapezoids and adjacent cross streets nearly meet at the rails (junctions about 25 m apart on the rail). The rails' ends are joined by 50 m radius half-circles. Rails two lanes per direction, cross streets one."
+ },
+ {
+  "id": "n027",
+  "set": "novel",
+  "prompt": "A chevron grid: a 3-by-3 block grid 300 m across where every east-west street is a chevron that bends 15 degrees upward at the middle north-south street and 15 degrees back after it, so all four east-west streets are parallel chevrons and the blocks are chevron-shaped, while the north-south streets stay straight. The chevron bends fall on the middle column's junctions. One lane per direction, outer boundary closed."
+ },
+ {
+  "id": "n030",
+  "set": "novel",
+  "prompt": "A wave arterial: a 560 m two-lane-per-direction arterial built as four consecutive arcs of 120 m radius that alternate left and right, each sweeping 40 degrees, so the road is a smooth sinusoid. Three straight one-lane cross streets cross it at four-way junctions placed exactly at the inflection points where the arterial is momentarily straight; each cross street runs 100 m either side to open map edges."
+ },
+ {
+  "id": "n039",
+  "set": "novel",
+  "prompt": "A T on a sweeping bend: a two-lane-per-direction road with a single 90-degree curve of 260 m radius between two 150 m straights, with a T-junction placed exactly at the curve's midpoint whose stem leaves radially outward (perpendicular to the curve) and runs 150 m to an open edge. Both ends of the main road are open map edges. Add sidewalks on both sides."
+ },
+ {
+  "id": "n052",
+  "set": "novel",
+  "prompt": "A one-way ladder: two parallel one-way roads 40 m apart, the north one heading east and the south one heading west, 400 m long, joined by four diagonal single-lane one-way links at 45 degrees that alternate direction (north-to-south, then south-to-north, and so on), so every rail junction is a shallow merge or diverge rather than a crossing. The rails' ends are joined by 20 m radius one-way half-circles so the whole thing is one closed one-way circuit with shortcuts."
+ },
+ {
+  "id": "n055",
+  "set": "novel",
+  "prompt": "A terraced grid: a 3-by-2 block layout 360 m wide with three east-west streets on level terraces at 0, 6 and 12 m elevation, joined by four north-south streets that climb the 6 m between terraces over 120 m blocks (junctions all level, grade under 8%). Outer boundary closed, one lane per direction, sidewalks both sides."
+ },
+ {
+  "id": "n061",
+  "set": "novel",
+  "prompt": "A sunken 2-by-2: a 2-by-2 block grid 240 m square whose central four-way junction sits 6 m below the perimeter loop; the four interior streets descend 6 m over the 120 m from each perimeter T-junction to the centre with level ends. Perimeter and interior streets are all one lane per direction with sidewalks."
+ },
+ {
+  "id": "n075",
+  "set": "novel",
+  "prompt": "An arc-topped mixed chain: two east-west rails 120 m apart and 480 m long, the south rail straight and the north rail a 600 m radius arc bowing north, joined by six cross streets that alternate between perpendicular and leaning 30 degrees east, so the blocks alternate between right-angled trapezoids and slanted ones and adjacent junctions on the south rail are alternately 80 m and 20 m apart. Rail ends joined by 60 m radius half-circles; rails two lanes per direction, cross streets one."
+ },
+ {
+  "id": "n085",
+  "set": "novel",
+  "prompt": "A hillside fork tree: a two-lane trunk heads east at elevation 0, forks into two branches 30 degrees apart after 150 m, each branch forks again after 130 m, and the four tips are tied by a north-south collector 8 m higher than the trunk; the climb is spread evenly so every road segment rises about 2.7 m and every fork junction is level. The collector's ends bend back with 60 m radius arcs and descend to rejoin the trunk start. One lane per direction."
+ },
+ {
+  "id": "n096",
+  "set": "novel",
+  "prompt": "A double graded fan: a straight 300 m east-west main road with three four-way junctions 35 m apart, whose stems on the south side carry one, two and three lanes per direction and converge 90 m south into one three-way junction, while the stems on the north side (three, two and one lanes per direction, mirrored) converge 90 m north into another; from each convergence junction a two-lane-per-direction road continues 80 m outward and bends round with 50 m radius arcs to the nearer end of the main road, so the whole network is one closed figure with two lobes. Lane counts step with 30 m tapers on the stems."
+ },
+ {
+  "id": "n099",
+  "set": "novel",
+  "prompt": "A sunken egg: an egg-shaped closed ring (60 m radius west semicircle, 120 m radius east semicircle, 100 m straight sides) at elevation 0 with an interior X of two straight diagonal streets (at 45 degrees to the long axis) whose central four-way junction sits 4 m lower; the four diagonal streets run from T-junctions on the ring to the centre, each at least 90 m long and descending the 4 m with level ends. Ring two lanes per direction, interior one."
+ },
+ {
+  "id": "r004",
+  "set": "ordinary",
+  "prompt": "An ordinary residential street grid: 4 parallel north-south streets spaced 55 m apart cross 4 parallel east-west streets also spaced 55 m apart, every street one lane per direction, meeting at plain four-way junctions with no turn lanes or channelization, with square (unrounded) corners. The whole grid spans roughly 200 m x 200 m; all streets run straight and end at open map edges."
+ },
+ {
+  "id": "r009",
+  "set": "ordinary",
+  "prompt": "An ordinary collector street grid: 3 parallel north-south streets spaced 80 m apart cross 3 parallel east-west streets also spaced 80 m apart, every street two lanes per direction, meeting at plain four-way junctions with no turn lanes or channelization, with block corners rounded by 10 m radius fillets. The whole grid spans roughly 200 m x 200 m; all streets run straight and end at open map edges."
+ },
+ {
+  "id": "r011",
+  "set": "ordinary",
+  "prompt": "An ordinary residential street grid: 3 parallel north-south streets spaced 90 m apart cross 3 parallel east-west streets also spaced 90 m apart, every street one lane per direction, meeting at plain four-way junctions with no turn lanes or channelization, with block corners rounded by 10 m radius fillets. The whole grid spans roughly 200 m x 200 m; all streets run straight and end at open map edges."
+ },
+ {
+  "id": "r012",
+  "set": "ordinary",
+  "prompt": "An ordinary collector street grid: 4 parallel north-south streets spaced 50 m apart cross 4 parallel east-west streets also spaced 50 m apart, every street two lanes per direction, meeting at plain four-way junctions with no turn lanes or channelization, with square (unrounded) corners. The whole grid spans roughly 200 m x 200 m; all streets run straight and end at open map edges."
+ },
+ {
+  "id": "r014",
+  "set": "ordinary",
+  "prompt": "An ordinary residential street grid: 3 parallel north-south streets spaced 70 m apart cross 3 parallel east-west streets also spaced 70 m apart, every street one lane per direction, meeting at plain four-way junctions with no turn lanes or channelization, with square (unrounded) corners. The whole grid spans roughly 200 m x 200 m; all streets run straight and end at open map edges."
+ },
+ {
+  "id": "r021",
+  "set": "ordinary",
+  "prompt": "A residential feeder pattern: Fremont Street, a straight two-lane-per-direction arterial, runs east-west for 200 m. 4 one-lane-per-direction feeder streets meet it at plain three-way T junctions spaced 45 m apart on the north side only, each running 60-80 m before ending. Every third feeder ends in a short cul-de-sac loop of 15 m radius instead of continuing to the map edge. No turn lanes; ordinary stop-controlled T junctions."
+ },
+ {
+  "id": "r032",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 500 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 3 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 70 m apart along the arc, each cross street exactly perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ },
+ {
+  "id": "r034",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 400 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 5 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 40 m apart along the arc, each cross street exactly perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ },
+ {
+  "id": "r036",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 600 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 3 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 60 m apart along the arc, each cross street leaning 10 degrees off perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ },
+ {
+  "id": "r037",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 500 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 3 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 70 m apart along the arc, each cross street exactly perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ },
+ {
+  "id": "r038",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 250 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 3 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 60 m apart along the arc, each cross street leaning 10 degrees off perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ },
+ {
+  "id": "r040",
+  "set": "ordinary",
+  "prompt": "A gently curved arterial corridor: a two-lane-per-direction arterial follows a single 600 m radius arc over its 200 m length (a slight, realistic bow, not a sharp turn). 3 straight one-lane-per-direction cross streets meet it at ordinary four-way junctions spaced 60 m apart along the arc, each cross street leaning 10 degrees off perpendicular. Cross streets run 80-100 m to open edges on both sides."
+ }
+]

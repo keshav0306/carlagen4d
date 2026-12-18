@@ -1,0 +1,10 @@
+# CARLAGen4D system (Python 3.8, CARLA 0.9.15 client). Install the CARLA client first:
+#   pip install carla==0.9.15        (or the wheel/egg from $CARLA_ROOT/PythonAPI/carla/dist)
+numpy==1.24.4
+scipy==1.10.1
+shapely==2.0.7
+networkx==3.1
+matplotlib==3.7.5
+opencv-python
+Pillow==10.4.0
+tqdm

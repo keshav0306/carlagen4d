@@ -1,0 +1,30 @@
+{
+  "_note": "RAG STUB (deviation, orchestrator decision 1): 5 hand-written road-network descriptions in the style of OmniTester Fig. 7 (VLM summary of an OSM extract). Selected by keyword overlap with the request; seed k rotates tie order. Not OSM-derived, no embeddings.",
+  "examples": [
+    {
+      "id": "t_intersection",
+      "keywords": ["t-intersection", "t intersection", "side street", "ends at", "arterial", "three-leg", "t-shape"],
+      "description": "A T-intersection road network with three main segments. Segment 1 (Top): an arterial road with 2 lanes per direction running vertically from the top edge of the image to the centre, connecting node N to node C (about 100 m). Segment 2 (Bottom): the same arterial continues vertically with 2 lanes per direction from node C to node S at the bottom edge (about 100 m). Segment 3 (Right): a side street with 1 lane per direction running horizontally from node C to node E at the right edge (about 100 m). The three legs meet at node C at right angles; node C is signalised. Every bidirectional road is two opposite edges."
+    },
+    {
+      "id": "four_way",
+      "keywords": ["four-way", "4-way", "crossroad", "crossing", "cross intersection", "two roads intersect"],
+      "description": "A four-way crossroad with four main segments radiating from a central signalised node C. Segments 1 and 2 (Top and Bottom): a north-south boulevard with 2 lanes per direction, each about 100 m, connecting N-C and C-S. Segments 3 and 4 (Left and Right): an east-west road with 1 lane per direction, each about 100 m, connecting W-C and C-E. All four legs meet at right angles. Each bidirectional road is defined as two opposite one-way edges."
+    },
+    {
+      "id": "y_fork",
+      "keywords": ["fork", "y-shaped", "y-fork", "splits", "branch", "diverges", "one-way"],
+      "description": "A Y-shaped fork with three main segments. Segment 1 (Bottom): a one-way main road with 3 lanes running vertically from the bottom edge of the image (node S) up to the split node F at the centre (about 120 m). Segment 2 (Top-Left): a one-way branch with 2 lanes leaving node F at about 20 degrees to the left of the original direction and running to node L near the top-left (about 100 m). Segment 3 (Top-Right): a one-way branch with 1 lane leaving node F at about 20 degrees to the right, running to node R near the top-right (about 100 m). The branches diverge at an acute angle, so the fork is a slight split rather than a right-angle junction."
+    },
+    {
+      "id": "freeway_offramp",
+      "keywords": ["off-ramp", "offramp", "exit ramp", "freeway", "highway", "ramp", "motorway", "local road"],
+      "description": "A freeway off-ramp comprising three main segments. Segment 1 (Top): a freeway with 3 lanes running vertically from the top edge of the image (node A) to the diverge node B at the centre (about 150 m). Segment 2 (Bottom): the freeway continues vertically with 3 lanes from node B to node C at the bottom edge (about 150 m). Segment 3 (Right Curve): a 1-lane exit ramp leaves node B on the right-hand side, initially almost parallel to the freeway, then bends progressively to the right in a smooth arc (defined by intermediate shape points) and straightens out to join node D on a 1-lane-per-direction local road running east-west (about 120 m of ramp). The freeway is one-way in this excerpt; the local road is bidirectional (two opposite edges)."
+    },
+    {
+      "id": "grid_district",
+      "keywords": ["grid", "district", "downtown", "blocks", "avenues", "streets", "city", "signalised intersections", "boulevard", "diagonal"],
+      "description": "A small downtown district laid out as a 3 by 3 grid of signalised intersections with square blocks of about 150 m. Segments: three north-south streets and three east-west streets, each a bidirectional road defined as two opposite one-way edges between neighbouring grid nodes (node ids like A0..C2, row letter and column digit). The two central streets (the middle column and the middle row) are avenues with 2 lanes per direction; the other four streets have 1 lane per direction. Corner nodes have 2 legs, edge nodes 3 legs, the centre node 4 legs. An optional diagonal boulevard with 1 lane per direction runs from the south-west corner node to the north-east corner node, passing through the centre node, adding two legs there."
+    }
+  ]
+}

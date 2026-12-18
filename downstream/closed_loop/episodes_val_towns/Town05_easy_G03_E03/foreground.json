@@ -1,0 +1,1503 @@
+{
+  "scenario": "The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change.",
+  "agents": [
+    {
+      "type": "vehicle",
+      "is_ego": true,
+      "start_road_id": 44,
+      "start_lane_id": -2,
+      "start_section_id": 0,
+      "start_distance_along_lane": 2,
+      "motion_description": "Ego vehicle driving north along road 44 in lane -2, approaching a slow-moving leading vehicle ahead in the same lane. Ego decelerates and signals intent to change into the left lane (-1) to overtake, while watching the adversarial car weaving in that target lane.",
+      "trajectory": [
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5759,
+            "y": -17.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5765,
+            "y": -19.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5771,
+            "y": -21.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5776,
+            "y": -23.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5782,
+            "y": -25.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5787,
+            "y": -27.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5798,
+            "y": -31.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5804,
+            "y": -33.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5809,
+            "y": -35.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5815,
+            "y": -37.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.582,
+            "y": -39.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0826,
+            "y": -41.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0831,
+            "y": -43.5848,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0837,
+            "y": -45.5848,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0842,
+            "y": -47.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0848,
+            "y": -49.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0853,
+            "y": -51.5848,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0859,
+            "y": -53.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0864,
+            "y": -55.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.087,
+            "y": -57.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0875,
+            "y": -59.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0881,
+            "y": -61.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0886,
+            "y": -63.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0892,
+            "y": -65.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0897,
+            "y": -67.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        }
+      ],
+      "blueprint": "vehicle.tesla.model3",
+      "motion": {
+        "speed_profile": [
+          {
+            "from_waypoint": 0,
+            "speed_mps": 7.0
+          },
+          {
+            "from_waypoint": 6,
+            "speed_mps": 4.0
+          },
+          {
+            "from_waypoint": 7,
+            "speed_mps": 5.0
+          },
+          {
+            "from_waypoint": 9,
+            "speed_mps": 4.0
+          },
+          {
+            "from_waypoint": 10,
+            "speed_mps": 3.0
+          },
+          {
+            "from_waypoint": 12,
+            "speed_mps": 4.0
+          },
+          {
+            "from_waypoint": 13,
+            "speed_mps": 5.0
+          },
+          {
+            "from_waypoint": 14,
+            "speed_mps": 7.0
+          }
+        ],
+        "max_accel_mps2": 2.0,
+        "max_decel_mps2": 3.0,
+        "start": {
+          "delay_s": 0.0,
+          "trigger": null
+        },
+        "stops": [],
+        "end_behavior": "continue",
+        "reactive": {
+          "vehicles": true,
+          "pedestrians": true,
+          "traffic_lights": true
+        },
+        "lights": []
+      },
+      "on_road_check": {
+        "ok": true,
+        "n_samples": 71,
+        "start_offset_m": 0.0,
+        "offroad": 0,
+        "gaps": 0,
+        "issues": []
+      },
+      "generated_code": "def generate_trajectory(ctx, RoadOption, carla, TrajectoryUtils, math):\n    \"\"\"Ego follows lane -2 behind slow lead vehicle, then makes a smooth ~20m lane change into lane -1, continuing past the weaving adversarial car.\"\"\"\n    step = 2.0\n    cur = ctx.start_waypoint\n    traj = []\n    # Approach in lane -2 (~12m)\n    for i in range(6):\n        traj.append((cur, RoadOption.LANEFOLLOW))\n        nxt = cur.next(step)\n        if not nxt:\n            break\n        cur = nxt[0]\n\n    # Determine lane-change endpoints\n    start_loc = cur.transform.location\n    far = cur.next(22.0)\n    end_wp = far[0].get_left_lane() if far else None\n    if end_wp is not None and end_wp.lane_type == carla.LaneType.Driving:\n        end_loc = end_wp.transform.location\n        n_steps = 11\n        for i in range(1, n_steps + 1):\n            t = i / n_steps\n            x = start_loc.x + (end_loc.x - start_loc.x) * t\n            y = start_loc.y + (end_loc.y - start_loc.y) * t\n            z = start_loc.z + (end_loc.z - start_loc.z) * t\n            loc = carla.Location(x, y, z)\n            wp = ctx.wmap.get_waypoint(loc, project_to_road=True, lane_type=carla.LaneType.Driving)\n            traj.append((wp, RoadOption.CHANGELANELEFT))\n        cur = end_wp\n\n    # Continue following lane -1 to complete the overtake\n    for i in range(8):\n        nxt = cur.next(step)\n        if not nxt:\n            break\n        cur = nxt[0]\n        traj.append((cur, RoadOption.LANEFOLLOW))\n    return traj"
+    },
+    {
+      "type": "vehicle",
+      "is_ego": false,
+      "start_road_id": 44,
+      "start_lane_id": -2,
+      "start_section_id": 0,
+      "start_distance_along_lane": 10,
+      "motion_description": "Slow-moving leading vehicle traveling north in lane -2 at reduced, steady speed, staying centered in its lane, prompting the ego vehicle behind to seek a lane change to pass.",
+      "trajectory": [
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5804,
+            "y": -33.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5809,
+            "y": -35.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5815,
+            "y": -37.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.582,
+            "y": -39.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5826,
+            "y": -41.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5831,
+            "y": -43.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5837,
+            "y": -45.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5842,
+            "y": -47.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5848,
+            "y": -49.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5853,
+            "y": -51.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5859,
+            "y": -53.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5864,
+            "y": -55.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.587,
+            "y": -57.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5875,
+            "y": -59.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5881,
+            "y": -61.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5886,
+            "y": -63.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5892,
+            "y": -65.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5897,
+            "y": -67.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5903,
+            "y": -69.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5908,
+            "y": -71.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        }
+      ],
+      "blueprint": "vehicle.bmw.grandtourer",
+      "motion": {
+        "speed_profile": [
+          {
+            "from_waypoint": 0,
+            "speed_mps": 3.0
+          }
+        ],
+        "max_accel_mps2": 2.0,
+        "max_decel_mps2": 3.0,
+        "start": {
+          "delay_s": 0.0,
+          "trigger": null
+        },
+        "stops": [],
+        "end_behavior": "continue",
+        "reactive": {
+          "vehicles": true,
+          "pedestrians": true,
+          "traffic_lights": true
+        },
+        "lights": []
+      },
+      "on_road_check": {
+        "ok": true,
+        "n_samples": 56,
+        "start_offset_m": 0.0,
+        "offroad": 0,
+        "gaps": 0,
+        "issues": []
+      },
+      "generated_code": "def generate_trajectory(ctx, RoadOption, carla, TrajectoryUtils, math):\n    \"\"\"Slow-moving leading vehicle cruising steadily north in lane -2.\"\"\"\n    return TrajectoryUtils.follow_lane(ctx, ctx.start_waypoint, 20, 2.0)"
+    },
+    {
+      "type": "vehicle",
+      "is_ego": false,
+      "start_road_id": 44,
+      "start_lane_id": -1,
+      "start_section_id": 0,
+      "start_distance_along_lane": 7,
+      "motion_description": "Adversarial vehicle traveling north in lane -1 (the ego's target lane), continuously and erratically weaving laterally toward lane -2 and back, varying its speed, making its position unpredictable and complicating the ego vehicle's lane-change decision.",
+      "trajectory": [
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0787,
+            "y": -27.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0793,
+            "y": -29.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0798,
+            "y": -31.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0809,
+            "y": -35.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0815,
+            "y": -37.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.082,
+            "y": -39.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0826,
+            "y": -41.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0831,
+            "y": -43.5848,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5837,
+            "y": -45.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5842,
+            "y": -47.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5848,
+            "y": -49.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5853,
+            "y": -51.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5859,
+            "y": -53.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 6
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5864,
+            "y": -55.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.587,
+            "y": -57.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5875,
+            "y": -59.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5881,
+            "y": -61.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5886,
+            "y": -63.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5892,
+            "y": -65.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5897,
+            "y": -67.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -2,
+            "section_id": 0,
+            "x": -184.5903,
+            "y": -69.5857,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 44,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0908,
+            "y": -71.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -90.016,
+            "roll": 0.0,
+            "is_junction": false
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0914,
+            "y": -73.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0919,
+            "y": -75.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0925,
+            "y": -77.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.093,
+            "y": -79.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 5
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0936,
+            "y": -81.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0941,
+            "y": -83.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0947,
+            "y": -85.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0953,
+            "y": -87.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0958,
+            "y": -89.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0964,
+            "y": -91.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0969,
+            "y": -93.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        },
+        {
+          "waypoint": {
+            "road_id": 552,
+            "lane_id": -1,
+            "section_id": 0,
+            "x": -188.0975,
+            "y": -95.5847,
+            "z": 0.0555,
+            "pitch": 0.0,
+            "yaw": -450.016,
+            "roll": 0.0,
+            "is_junction": true
+          },
+          "road_option": 4
+        }
+      ],
+      "blueprint": "vehicle.volkswagen.t2",
+      "motion": {
+        "speed_profile": [
+          {
+            "from_waypoint": 0,
+            "speed_mps": 3.0
+          },
+          {
+            "from_waypoint": 3,
+            "speed_mps": 3.2
+          },
+          {
+            "from_waypoint": 7,
+            "speed_mps": 3.0
+          },
+          {
+            "from_waypoint": 9,
+            "speed_mps": 3.2
+          },
+          {
+            "from_waypoint": 13,
+            "speed_mps": 2.8
+          },
+          {
+            "from_waypoint": 16,
+            "speed_mps": 3.5
+          },
+          {
+            "from_waypoint": 20,
+            "speed_mps": 3.0
+          },
+          {
+            "from_waypoint": 22,
+            "speed_mps": 3.5
+          },
+          {
+            "from_waypoint": 26,
+            "speed_mps": 3.0
+          }
+        ],
+        "max_accel_mps2": 1.5,
+        "max_decel_mps2": 2.5,
+        "start": {
+          "delay_s": 8.0,
+          "trigger": null
+        },
+        "stops": [],
+        "end_behavior": "continue",
+        "reactive": {
+          "vehicles": false,
+          "pedestrians": false,
+          "traffic_lights": true
+        },
+        "lights": []
+      },
+      "on_road_check": {
+        "ok": true,
+        "n_samples": 99,
+        "start_offset_m": 0.0,
+        "offroad": 0,
+        "gaps": 0,
+        "issues": []
+      },
+      "generated_code": "def generate_trajectory(ctx, RoadOption, carla, TrajectoryUtils, math):\n    \"\"\"Adversarial vehicle weaves gently between lane -1 and lane -2 with varying speed, drifting toward lane -2 periodically, making its lateral position unpredictable for the ego's lane change.\"\"\"\n    step = 2.0\n\n    def lane_change(ctx, cur, to_left, dist, n_steps, RoadOption, carla):\n        start_loc = cur.transform.location\n        far = cur.next(dist)\n        if not far:\n            return [], cur\n        target_wp = far[0].get_left_lane() if to_left else far[0].get_right_lane()\n        if target_wp is None or target_wp.lane_type != carla.LaneType.Driving:\n            return [], cur\n        end_loc = target_wp.transform.location\n        pts = []\n        opt = RoadOption.CHANGELANELEFT if to_left else RoadOption.CHANGELANERIGHT\n        for i in range(1, n_steps + 1):\n            t = i / n_steps\n            x = start_loc.x + (end_loc.x - start_loc.x) * t\n            y = start_loc.y + (end_loc.y - start_loc.y) * t\n            z = start_loc.z + (end_loc.z - start_loc.z) * t\n            loc = carla.Location(x, y, z)\n            wp = ctx.wmap.get_waypoint(loc, project_to_road=True, lane_type=carla.LaneType.Driving)\n            pts.append((wp, opt))\n        return pts, target_wp\n\n    cur = ctx.start_waypoint  # lane -1\n    traj = []\n    # short lead-in in lane -1\n    for i in range(3):\n        traj.append((cur, RoadOption.LANEFOLLOW))\n        nxt = cur.next(step)\n        if not nxt:\n            break\n        cur = nxt[0]\n\n    # weave to lane -2 (gentle, longer transition)\n    pts, cur = lane_change(ctx, cur, False, 20.0, 10, RoadOption, carla)\n    traj += pts\n\n    # follow lane -2 briefly\n    for i in range(3):\n        nxt = cur.next(step)\n        if not nxt:\n            break\n        cur = nxt[0]\n        traj.append((cur, RoadOption.LANEFOLLOW))\n\n    # weave back to lane -1\n    pts2, cur = lane_change(ctx, cur, True, 20.0, 10, RoadOption, carla)\n    traj += pts2\n\n    # follow lane -1 to the end\n    for i in range(8):\n        nxt = cur.next(step)\n        if not nxt:\n            break\n        cur = nxt[0]\n        traj.append((cur, RoadOption.LANEFOLLOW))\n\n    return traj"
+    }
+  ],
+  "rollout": {
+    "horizon_s": 40.8124477638376,
+    "dt": 0.05,
+    "ego": "vehicle_0",
+    "actors": [
+      {
+        "actor": "vehicle_0",
+        "type": "vehicle.tesla.model3",
+        "started_at_s": 0.75,
+        "travelled_m": 150.5,
+        "path_reached": 1.0,
+        "final_speed_mps": 0.0,
+        "final_state": "moving",
+        "motion_events": [
+          {
+            "t": 0.0,
+            "event": "start"
+          }
+        ]
+      },
+      {
+        "actor": "vehicle_1",
+        "type": "vehicle.bmw.grandtourer",
+        "started_at_s": 0.9,
+        "travelled_m": 106.2,
+        "path_reached": 1.0,
+        "final_speed_mps": 2.73,
+        "final_state": "moving",
+        "motion_events": [
+          {
+            "t": 0.0,
+            "event": "start"
+          }
+        ]
+      },
+      {
+        "actor": "vehicle_2",
+        "type": "vehicle.volkswagen.t2",
+        "started_at_s": 8.8,
+        "travelled_m": 86.0,
+        "path_reached": 1.0,
+        "final_speed_mps": 2.7,
+        "final_state": "moving",
+        "motion_events": [
+          {
+            "t": 8.0,
+            "event": "start"
+          }
+        ]
+      }
+    ],
+    "collisions": [],
+    "red_light_runs": [],
+    "stop_sign_runs": [],
+    "blocked": [
+      {
+        "actor": "vehicle_0",
+        "from": 29.2,
+        "until": null,
+        "in_front": null,
+        "red_light": true
+      }
+    ],
+    "closest_to_ego": {
+      "vehicle_1": {
+        "distance_m": 3.51,
+        "t": 14.35,
+        "actor_speed_mps": 2.7,
+        "ego_speed_mps": 6.8,
+        "ahead_of_ego": true
+      },
+      "vehicle_2": {
+        "distance_m": 3.5,
+        "t": 3.8,
+        "actor_speed_mps": 0.0,
+        "ego_speed_mps": 3.8,
+        "ahead_of_ego": true
+      }
+    },
+    "min_ttc_to_ego": {
+      "vehicle_1": {
+        "ttc_s": 6.11,
+        "t": 1.75
+      }
+    },
+    "peak_lateral_accel": {
+      "vehicle_1": {
+        "mps2": 0.03,
+        "t": 2.2,
+        "speed_mps": 2.6,
+        "xy": [
+          -184.6,
+          -35.6
+        ]
+      },
+      "vehicle_0": {
+        "mps2": 1.24,
+        "t": 8.6,
+        "speed_mps": 3.1,
+        "xy": [
+          -185.3,
+          -39.3
+        ]
+      },
+      "vehicle_2": {
+        "mps2": 1.73,
+        "t": 24.3,
+        "speed_mps": 3.2,
+        "xy": [
+          -185.2,
+          -67.9
+        ]
+      }
+    },
+    "path_end_t": {
+      "vehicle_1": 12.5,
+      "vehicle_0": 13.5,
+      "vehicle_2": 31.5
+    },
+    "after_path_events": [],
+    "sim_seconds": 40.8124477638376,
+    "wall_seconds": 3.4
+  },
+  "rollouts_run": 4
+}

@@ -1,0 +1,10 @@
+{
+ "id": "Town05_junction_T20_E79",
+ "category": "Pedestrian Intrusion on Straight Roads",
+ "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops.",
+ "map_id": "Town05",
+ "town": "Town05",
+ "source_episode": "junction_T20_E79",
+ "source_group": "junction",
+ "kind": "stock-town replica"
+}

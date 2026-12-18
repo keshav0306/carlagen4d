@@ -1,0 +1,8 @@
+{
+ "id": "E48",
+ "map_id": "S01",
+ "group": "easy",
+ "category": "Lane Change Interference",
+ "prompt": "The ego vehicle is changing to the right lane; the adversarial car is driving parallel to the ego and blocking its path.",
+ "z_range_m": 0.0
+}

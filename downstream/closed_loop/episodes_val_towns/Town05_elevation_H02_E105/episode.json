@@ -1,0 +1,10 @@
+{
+ "id": "Town05_elevation_H02_E105",
+ "category": "Opposite-Lane Bypass with Oncoming Hazards",
+ "prompt": "The ego encounters a parked car blocking its lane and must use the opposite lane to bypass the vehicle when an oncoming pedestrian enters the lane without warning and suddenly stops, necessitating the ego to brake sharply or steer to avoid hitting the pedestrian.",
+ "map_id": "Town05",
+ "town": "Town05",
+ "source_episode": "elevation_H02_E105",
+ "source_group": "elevation",
+ "kind": "stock-town replica"
+}

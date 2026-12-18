@@ -1,0 +1,8 @@
+{
+ "id": "E67",
+ "map_id": "H04",
+ "group": "elevation",
+ "category": "Intersection Turns with Adversarial Agents",
+ "prompt": "The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection.",
+ "z_range_m": 6.5
+}

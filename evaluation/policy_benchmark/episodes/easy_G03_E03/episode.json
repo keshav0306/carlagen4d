@@ -1,0 +1,7 @@
+{
+ "id": "E03",
+ "map_id": "G03",
+ "group": "easy",
+ "category": "Lane Change Interference",
+ "prompt": "The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change."
+}

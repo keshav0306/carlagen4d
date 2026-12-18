@@ -1,0 +1,77 @@
+diff --git a/lctgen/gpt/models.py b/lctgen/gpt/models.py
+index ecd6d38..f7b3366 100644
+--- a/lctgen/gpt/models.py
++++ b/lctgen/gpt/models.py
+@@ -1,7 +1,13 @@
+ import abc
+ import pathlib
+ import os
+-import openai
++import sys
++
++# B1 patch (2026-09-16): `import openai` removed. The Interpreter now goes through the shared
++# Anthropic client (anthropic_agent.BaseAgent). The gpt-4 / codex branches are kept below for
++# reference but import openai lazily, so this module loads without the openai package.
++ANTHROPIC_AGENT_SRC = os.environ.get(
++    'ANTHROPIC_AGENT_SRC', 'carlagen4d')
+ 
+ folder = os.path.dirname(__file__)
+ print(folder)
+@@ -29,15 +35,42 @@ class CodexModel(BasicLLM):
+       self.sys_prompt = open(sys_prompt_path).read().strip()
+     else:
+       self.sys_prompt = "Only answer with a function starting def execute_command."
++    self._agent = None
+   
+   def prepare_prompt(self, query, base_prompt):
+     extended_prompt = base_prompt.replace("INSERT_QUERY_HERE", query)
+     return extended_prompt
+ 
++  def _anthropic_query(self, extended_prompt):
++    # B1 rewire: system prompt file -> BaseAgent.instructions, extended prompt -> pipeline().
++    # Temperature / max_tokens semantics of the yaml cfg are honoured through the client's env knobs.
++    # 2026-09-16: claude-sonnet-5 rejects the `temperature` field outright (HTTP 400
++    # "`temperature` is deprecated for this model"), so the cfg value (0.1) can only be forwarded on
++    # request (LCTGEN_SEND_TEMPERATURE=1); by default the request carries no temperature (API default).
++    if os.environ.get('LCTGEN_SEND_TEMPERATURE') == '1':
++      os.environ['LLM_TEMPERATURE'] = str(self.codex_cfg.TEMPERATURE)
++    else:
++      os.environ.pop('LLM_TEMPERATURE', None)
++    # cfg MAX_TOKENS (2048, GPT-4 era) is NOT forwarded: claude-sonnet-5 reasons adaptively and a 2048
++    # output cap was hit with an empty reply on the CIREN queries; the client default (24000) is used.
++    if ANTHROPIC_AGENT_SRC not in sys.path:
++      sys.path.insert(0, ANTHROPIC_AGENT_SRC)
++    from anthropic_agent import BaseAgent
++    if self._agent is None:
++      self._agent = BaseAgent('lctgen_interpreter', instructions=self.sys_prompt,
++                              model=os.environ.get('ANTHROPIC_MODEL', 'claude-sonnet-5'))
++    resp = self._agent.pipeline(extended_prompt)  # fresh single-turn conversation each call
++    if resp is None:
++      raise RuntimeError('anthropic_agent.pipeline returned None (iteration limit)')
++    return resp.content[0].text
++
+   def llm_query(self, extended_prompt):
+     if self.codex_cfg.MODEL == 'debug':
+       resp = self.sys_prompt
++    elif self.codex_cfg.MODEL == 'anthropic':
++      resp = self._anthropic_query(extended_prompt)
+     elif self.codex_cfg.MODEL in ("gpt-4", "gpt-3.5-turbo", "gpt-3.5-turbo-16k"):
++      import openai  # original path; openai is deliberately not installed in llm_baselines
+       responses = openai.ChatCompletion.create(
+               model=self.codex_cfg.MODEL,
+               messages=[
+@@ -52,6 +85,7 @@ class CodexModel(BasicLLM):
+               )
+       resp = responses['choices'][0]['message']['content']
+     else:
++      import openai  # original path; openai is deliberately not installed in llm_baselines
+       response = openai.Completion.create(
+           model="code-davinci-002",
+           temperature=self.codex_cfg.temperature,
+@@ -77,4 +111,4 @@ class NullCodex(CodexModel):
+   def llm_query(self, extended_prompt):
+     # for debugging
+     return extended_prompt
+-  
+\ No newline at end of file
++  

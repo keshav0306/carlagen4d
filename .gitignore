@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+outputs/
+data/
+checkpoints/
+assets/
+baselines/ttsg/upstream/
+/third_party/
+*.log
+.env

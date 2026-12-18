@@ -1,0 +1,113 @@
+diff --git a/agents/rl_birdview/models/ppo.py b/agents/rl_birdview/models/ppo.py
+index 269f7ab..ea550f5 100644
+--- a/agents/rl_birdview/models/ppo.py
++++ b/agents/rl_birdview/models/ppo.py
+@@ -222,7 +222,7 @@ class PPO():
+ 
+         self.ep_stat_buffer = deque(maxlen=100)
+         self._last_obs = self.env.reset()
+-        self._last_dones = np.zeros((self.env.num_envs,), dtype=np.bool)
++        self._last_dones = np.zeros((self.env.num_envs,), dtype=bool)
+ 
+         callback.init_callback(self)
+ 
+diff --git a/carla_gym/core/obs_manager/birdview/chauffeurnet.py b/carla_gym/core/obs_manager/birdview/chauffeurnet.py
+index 4f74906..119d716 100644
+--- a/carla_gym/core/obs_manager/birdview/chauffeurnet.py
++++ b/carla_gym/core/obs_manager/birdview/chauffeurnet.py
+@@ -69,7 +69,9 @@ class ObsManager(ObsManagerBase):
+         self._parent_actor = parent_actor
+         self._world = self._parent_actor.vehicle.get_world()
+ 
+-        maps_h5_path = self._map_dir / (self._world.get_map().name + '.h5')
++        # CARLA 0.9.15 reports map names as 'Carla/Maps/Town01' (0.9.10 gave 'Town01'), and every
++        # OpenDRIVE-generated world as 'OpenDriveMap'; the h5 is baked under the last path component.
++        maps_h5_path = self._map_dir / (self._world.get_map().name.split('/')[-1] + '.h5')
+         with h5py.File(maps_h5_path, 'r', libver='latest', swmr=True) as hf:
+             self._road = np.array(hf['road'], dtype=np.uint8)
+             self._lane_marking_all = np.array(hf['lane_marking_all'], dtype=np.uint8)
+@@ -116,7 +118,11 @@ class ObsManager(ObsManagerBase):
+             c_ev = abs(ev_loc.x - w.location.x) < 1.0 and abs(ev_loc.y - w.location.y) < 1.0
+             return c_distance and (not c_ev)
+ 
+-        vehicle_bbox_list = self._world.get_level_bbs(carla.CityObjectLabel.Vehicles)
++        # CARLA 0.9.14+ split the single 'Vehicles' label into per-type labels; take their union.
++        vehicle_bbox_list = []
++        for _label in (carla.CityObjectLabel.Car, carla.CityObjectLabel.Truck, carla.CityObjectLabel.Bus,
++                       carla.CityObjectLabel.Motorcycle, carla.CityObjectLabel.Bicycle):
++            vehicle_bbox_list += list(self._world.get_level_bbs(_label))
+         walker_bbox_list = self._world.get_level_bbs(carla.CityObjectLabel.Pedestrians)
+         if self._scale_bbox:
+             vehicles = self._get_surrounding_actors(vehicle_bbox_list, is_within_distance, 1.0)
+@@ -139,10 +145,10 @@ class ObsManager(ObsManagerBase):
+             = self._get_history_masks(M_warp)
+ 
+         # road_mask, lane_mask
+-        road_mask = cv.warpAffine(self._road, M_warp, (self._width, self._width)).astype(np.bool)
+-        lane_mask_all = cv.warpAffine(self._lane_marking_all, M_warp, (self._width, self._width)).astype(np.bool)
++        road_mask = cv.warpAffine(self._road, M_warp, (self._width, self._width)).astype(bool)
++        lane_mask_all = cv.warpAffine(self._lane_marking_all, M_warp, (self._width, self._width)).astype(bool)
+         lane_mask_broken = cv.warpAffine(self._lane_marking_white_broken, M_warp,
+-                                         (self._width, self._width)).astype(np.bool)
++                                         (self._width, self._width)).astype(bool)
+ 
+         # route_mask
+         route_mask = np.zeros([self._width, self._width], dtype=np.uint8)
+@@ -150,7 +156,7 @@ class ObsManager(ObsManagerBase):
+                                    for wp, _ in self._parent_actor.route_plan[0:80]])
+         route_warped = cv.transform(route_in_pixel, M_warp)
+         cv.polylines(route_mask, [np.round(route_warped).astype(np.int32)], False, 1, thickness=16)
+-        route_mask = route_mask.astype(np.bool)
++        route_mask = route_mask.astype(bool)
+ 
+         # ev_mask
+         ev_mask = self._get_mask_from_actor_list([(ev_transform, ev_bbox.location, ev_bbox.extent)], M_warp)
+@@ -232,9 +238,11 @@ class ObsManager(ObsManagerBase):
+         for sp_locs in stopline_vtx:
+             stopline_in_pixel = np.array([[self._world_to_pixel(x)] for x in sp_locs])
+             stopline_warped = cv.transform(stopline_in_pixel, M_warp)
+-            cv.line(mask, tuple(stopline_warped[0, 0]), tuple(stopline_warped[1, 0]),
+-                    color=1, thickness=6)
+-        return mask.astype(np.bool)
++            # OpenCV 4.x rejects float points in cv.line (older versions truncated them silently).
++            pt1 = tuple(int(round(float(v))) for v in stopline_warped[0, 0])
++            pt2 = tuple(int(round(float(v))) for v in stopline_warped[1, 0])
++            cv.line(mask, pt1, pt2, color=1, thickness=6)
++        return mask.astype(bool)
+ 
+     def _get_mask_from_actor_list(self, actor_list, M_warp):
+         mask = np.zeros([self._width, self._width], dtype=np.uint8)
+@@ -252,7 +260,7 @@ class ObsManager(ObsManagerBase):
+             corners_warped = cv.transform(corners_in_pixel, M_warp)
+ 
+             cv.fillConvexPoly(mask, np.round(corners_warped).astype(np.int32), 1)
+-        return mask.astype(np.bool)
++        return mask.astype(bool)
+ 
+     @staticmethod
+     def _get_surrounding_actors(bbox_list, criterium, scale=None):
+diff --git a/carla_gym/utils/traffic_light.py b/carla_gym/utils/traffic_light.py
+index c8782ff..f1c8628 100644
+--- a/carla_gym/utils/traffic_light.py
++++ b/carla_gym/utils/traffic_light.py
+@@ -42,12 +42,19 @@ def _get_traffic_light_waypoints(traffic_light, carla_map):
+         # loc_right = wpx.transform.location + 0.4 * wpx.lane_width * vec_right
+         # stopline_vertices.append([loc_left, loc_right])
+ 
++        dead_end = False
+         while not wpx.is_intersection:
+-            next_wp = wpx.next(0.5)[0]
++            nxt = wpx.next(0.5)
++            if not nxt:  # lane runs out of road before any junction (trigger volume spans an outgoing lane)
++                dead_end = True
++                break
++            next_wp = nxt[0]
+             if next_wp and not next_wp.is_intersection:
+                 wpx = next_wp
+             else:
+                 break
++        if dead_end:
++            continue
+         junction_wps.append(wpx)
+ 
+         stopline_wps.append(wpx)

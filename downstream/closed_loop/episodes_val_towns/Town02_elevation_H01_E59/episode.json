@@ -1,0 +1,10 @@
+{
+ "id": "Town02_elevation_H01_E59",
+ "category": "Intersection Turns with Adversarial Agents",
+ "prompt": "The ego vehicle is turning left at an intersection; the adversarial cyclist on the left front suddenly stops in the middle of the intersection and dismounts, obstructing the ego vehicle's path.",
+ "map_id": "Town02",
+ "town": "Town02",
+ "source_episode": "elevation_H01_E59",
+ "source_group": "elevation",
+ "kind": "stock-town replica"
+}

@@ -1,0 +1,7 @@
+{
+ "id": "E27",
+ "map_id": "G01",
+ "group": "easy",
+ "category": "Intersection Right-of-Way Violations",
+ "prompt": "The ego vehicle is maintaining a constant speed; the adversarial car, coming from the right, blocks multiple lanes by driving extremely slowly, forcing the ego vehicle to change lanes."
+}

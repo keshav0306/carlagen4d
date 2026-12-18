@@ -1,0 +1,13 @@
+diff --git a/lctgen/config/path_cfg.py b/lctgen/config/path_cfg.py
+index fd86356..f4e68b1 100644
+--- a/lctgen/config/path_cfg.py
++++ b/lctgen/config/path_cfg.py
+@@ -22,5 +22,6 @@ _C.DATASET.DATA_LIST.ROOT = 'data/list'
+ _C.DATASET.DATA_PATH = 'data/demo/waymo' # change to your own data path here
+ _C.SAVE_DIR = 'results'
+ 
+-_C.LOGGER = 'wandb'
++# _C.LOGGER = 'wandb'  # B1 patch 2026-09-16: use tensorboard, avoid wandb login
++_C.LOGGER = 'tsboard'
+ # _C.LOGGER = 'tsboard'
+\ No newline at end of file

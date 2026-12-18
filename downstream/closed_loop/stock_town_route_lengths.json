@@ -1,0 +1,17 @@
+{
+ "easy_G01_E27": 465.8,
+ "easy_G03_E03": 425.8,
+ "easy_A01_E41": 415.1,
+ "easy_A03_E43": 423.9,
+ "easy_S01_E48": 481.2,
+ "junction_T01_E71": 163.4,
+ "junction_T04_E72": 202.6,
+ "junction_T20_E79": 46.5,
+ "junction_T25_E82": 408.3,
+ "junction_T32_E95": 90.7,
+ "elevation_H01_E59": 453.0,
+ "elevation_H02_E105": 350.2,
+ "elevation_H04_E67": 475.0,
+ "elevation_T03_E69": 413.7,
+ "elevation_T29_E70": 293.3
+}

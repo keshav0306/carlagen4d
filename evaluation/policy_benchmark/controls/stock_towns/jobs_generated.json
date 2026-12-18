@@ -1,0 +1,37 @@
+[
+ {
+  "name": "easy_G01_E27_s0",
+  "dir": "episodes/easy_G01_E27",
+  "group": "easy",
+  "source_episode": "easy_G01_E27",
+  "seed": 0
+ },
+ {
+  "name": "easy_G03_E03_s0",
+  "dir": "episodes/easy_G03_E03",
+  "group": "easy",
+  "source_episode": "easy_G03_E03",
+  "seed": 0
+ },
+ {
+  "name": "easy_A01_E41_s0",
+  "dir": "episodes/easy_A01_E41",
+  "group": "easy",
+  "source_episode": "easy_A01_E41",
+  "seed": 0
+ },
+ {
+  "name": "easy_A03_E43_s0",
+  "dir": "episodes/easy_A03_E43",
+  "group": "easy",
+  "source_episode": "easy_A03_E43",
+  "seed": 0
+ },
+ {
+  "name": "easy_S01_E48_s0",
+  "dir": "episodes/easy_S01_E48",
+  "group": "easy",
+  "source_episode": "easy_S01_E48",
+  "seed": 0
+ }
+]

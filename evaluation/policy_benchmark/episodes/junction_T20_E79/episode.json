@@ -1,0 +1,8 @@
+{
+ "id": "E79",
+ "map_id": "T20",
+ "group": "junction",
+ "category": "Pedestrian Intrusion on Straight Roads",
+ "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops.",
+ "z_range_m": 0.0
+}

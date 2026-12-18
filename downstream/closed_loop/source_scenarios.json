@@ -1,0 +1,122 @@
+[
+ {
+  "name": "easy_G01_E27",
+  "group": "easy",
+  "category": "Intersection Right-of-Way Violations",
+  "prompt": "The ego vehicle is maintaining a constant speed; the adversarial car, coming from the right, blocks multiple lanes by driving extremely slowly, forcing the ego vehicle to change lanes.",
+  "goal_m": 465.8,
+  "n_actors": 1
+ },
+ {
+  "name": "easy_G03_E03",
+  "group": "easy",
+  "category": "Lane Change Interference",
+  "prompt": "The ego vehicle is preparing to change lanes to evade a slow-moving leading vehicle; the adversarial car in the target lane starts weaving between lanes, making it difficult for the ego vehicle to predict its position and safely execute the lane change.",
+  "goal_m": 425.8,
+  "n_actors": 2
+ },
+ {
+  "name": "easy_A01_E41",
+  "group": "easy",
+  "category": "Opposite-Lane Bypass with Oncoming Hazards",
+  "prompt": "The ego approaches a parked car that is blocking its lane and must use the opposite lane to bypass the vehicle, cautiously monitoring oncoming traffic, and suddenly encounters a jaywalking pedestrian, requiring the ego to quickly assess the situation and respond appropriately to avoid a collision.",
+  "goal_m": 415.1,
+  "n_actors": 3
+ },
+ {
+  "name": "easy_A03_E43",
+  "group": "easy",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning left at an intersection; the adversarial motorcyclist on the right front pretends to cross the road but brakes abruptly at the edge of the road, causing confusion.",
+  "goal_m": 423.9,
+  "n_actors": 1
+ },
+ {
+  "name": "easy_S01_E48",
+  "group": "easy",
+  "category": "Lane Change Interference",
+  "prompt": "The ego vehicle is changing to the right lane; the adversarial car is driving parallel to the ego and blocking its path.",
+  "goal_m": 481.2,
+  "n_actors": 1
+ },
+ {
+  "name": "junction_T01_E71",
+  "group": "junction",
+  "category": "Lane Change Interference",
+  "prompt": "The ego vehicle is attempting to change lanes to avoid a slow-moving leading vehicle; the adversarial car in the target lane suddenly slows down, matching the speed of the leading vehicle, and effectively blocking the ego vehicle from completing the lane change.",
+  "goal_m": 163.4,
+  "n_actors": 2
+ },
+ {
+  "name": "junction_T04_E72",
+  "group": "junction",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning right at an intersection; the adversarial motorcyclist on the opposite sidewalk abruptly crosses the road from the right front and comes to a halt in the center of the intersection.",
+  "goal_m": 202.6,
+  "n_actors": 1
+ },
+ {
+  "name": "junction_T20_E79",
+  "group": "junction",
+  "category": "Pedestrian Intrusion on Straight Roads",
+  "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian suddenly appears from behind a parked car on the right front and suddenly stops.",
+  "goal_m": 46.5,
+  "n_actors": 2
+ },
+ {
+  "name": "junction_T25_E82",
+  "group": "junction",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning left at an intersection; the adversarial motorcyclist on the right front pretends to cross the road but brakes abruptly at the edge of the road, causing confusion.",
+  "goal_m": 408.3,
+  "n_actors": 1
+ },
+ {
+  "name": "junction_T32_E95",
+  "group": "junction",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning left at an intersection; the adversarial cyclist on the left front suddenly stops in the middle of the intersection and dismounts, obstructing the ego vehicle's path.",
+  "goal_m": 90.7,
+  "n_actors": 1
+ },
+ {
+  "name": "elevation_H01_E59",
+  "group": "elevation",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning left at an intersection; the adversarial cyclist on the left front suddenly stops in the middle of the intersection and dismounts, obstructing the ego vehicle's path.",
+  "goal_m": 453.0,
+  "n_actors": 1
+ },
+ {
+  "name": "elevation_H02_E105",
+  "group": "elevation",
+  "category": "Opposite-Lane Bypass with Oncoming Hazards",
+  "prompt": "The ego encounters a parked car blocking its lane and must use the opposite lane to bypass the vehicle when an oncoming pedestrian enters the lane without warning and suddenly stops, necessitating the ego to brake sharply or steer to avoid hitting the pedestrian.",
+  "goal_m": 350.2,
+  "n_actors": 2
+ },
+ {
+  "name": "elevation_H04_E67",
+  "group": "elevation",
+  "category": "Intersection Turns with Adversarial Agents",
+  "prompt": "The ego vehicle is turning left at an intersection; the adversarial pedestrian on the opposite sidewalk suddenly crosses the road from the right front and stops in the middle of the intersection.",
+  "goal_m": 475.0,
+  "n_actors": 1
+ },
+ {
+  "name": "elevation_T03_E69",
+  "group": "elevation",
+  "category": "Pedestrian Intrusion on Straight Roads",
+  "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian is hidden behind a vending machine on the right front, and abruptly dashes out onto the road, and stops directly in the path of the ego.",
+  "goal_m": 413.7,
+  "n_actors": 1
+ },
+ {
+  "name": "elevation_T29_E70",
+  "group": "elevation",
+  "category": "Pedestrian Intrusion on Straight Roads",
+  "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian appears from a driveway on the left and suddenly stops and walks diagonally.",
+  "goal_m": 293.3,
+  "n_actors": 1
+ }
+]

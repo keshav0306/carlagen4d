@@ -1,0 +1,8 @@
+{
+ "id": "E69",
+ "map_id": "T03",
+ "group": "elevation",
+ "category": "Pedestrian Intrusion on Straight Roads",
+ "prompt": "The ego vehicle is driving on a straight road; the adversarial pedestrian is hidden behind a vending machine on the right front, and abruptly dashes out onto the road, and stops directly in the path of the ego.",
+ "z_range_m": 15.0
+}
